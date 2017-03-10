@@ -16,7 +16,7 @@ Create a file, copy inside this basic program and save it as `test1.h`.
   #define RPI true
 #endif
 
-#define PJON_INCLUDE_TS true
+#define PJON_INCLUDE_TS true // Include only ThroughSerial
 #include "PJON/PJON.h"
 
 int main() {
