@@ -38,7 +38,7 @@ int main() {
   bus.update();
   printf("Attempting to receive from bus... \n");
   bus.receive();
-  printf("Success... \n");
+  printf("Success! \n");
   return 0;
 };
 ```
