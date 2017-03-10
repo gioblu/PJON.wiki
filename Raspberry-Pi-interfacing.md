@@ -44,4 +44,8 @@ int main() {
 ```
 After you have created the file be sure to include in the same directory the PJON library directory.
 
-Now it is necessary to compile `test.cpp` program using `gcc`. Open the terminal and navigate to the directory where you created `test.cpp`, then digit `gcc test.cpp -o compiled_program -std=c++11 -lwiringPi`. You should see a new file called `compiled_program`. Digiting `sudo ./compiled_program` if all goes well, you should see positive logging info appearing. Grab a level shifter and connect the Serial GPIO of your Raspberry Pi to exchange PJON packets with Arduino compatible devices.
+Now it is necessary to compile `test.cpp` program using `gcc`. 
+
+Open the terminal and navigate to the directory where you created `test.cpp`, then digit `gcc test.cpp -o compiled_program -std=c++11 -lwiringPi`. You should see a new file called `compiled_program`. 
+
+Digiting `sudo ./compiled_program` if all goes well, you should see positive logging info appearing. Grab a level shifter and connect the Serial GPIO of your Raspberry Pi to exchange PJON packets with Arduino compatible devices.
