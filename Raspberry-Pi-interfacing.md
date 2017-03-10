@@ -1,6 +1,6 @@
-Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi. A library providing the low level system related methods is necessary, for now PJON works with the help of `wiringPi`. It is generally already installed in the default raspbian distribution; if in your case is missing, digit `sudo apt-get install wiringPi`, after installation it should work fine.
+Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi. A library providing the low level methods is necessary, for now PJON works using `wiringPi`. It is already installed in the default raspbian distribution; if in your case is missing, digit `sudo apt-get install wiringPi`.
 
-Create a file, copy inside this basic program and save it as `test.cpp`.
+Create a file, copy inside the following program and save it as `test.cpp`.
 ```cpp
 #include <inttypes.h>
 #include <stdio.h>
@@ -44,17 +44,15 @@ int main() {
 ```
 After you have created the file be sure to include in the same directory the PJON library directory.
 
-Now it is necessary to compile `test.cpp` program using `gcc`. 
-
-Open the terminal and navigate to the directory where you created `test.cpp`, then digit: 
+Now it is necessary to compile `test.cpp` program using `gcc`, open the terminal and navigate to the directory where you created `test.cpp`, then digit: 
 
 `gcc test.cpp -o compiled_program -std=c++11 -lwiringPi` 
 
 You should see a new file called `compiled_program`. 
 
-Digiting: `sudo ./compiled_program` you should see positive logging info appearing. 
+Digiting: `sudo ./compiled_program` you execute the program and some logging info should appear. 
 
-Now lets program the Arduino compatible receiving device, using this simple sketch: 
+Now program the receiving Arduino compatible device, using the following sketch: 
 ```cpp
 #include <PJON.h>
 
