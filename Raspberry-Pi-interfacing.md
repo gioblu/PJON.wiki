@@ -52,4 +52,8 @@ Open the terminal and navigate to the directory where you created `test.cpp`, th
 
 You should see a new file called `compiled_program`. 
 
-Digiting: `sudo ./compiled_program` you should see positive logging info appearing. Grab a level shifter and connect the Serial GPIO of your Raspberry Pi to exchange PJON packets with Arduino compatible devices.
+Digiting: `sudo ./compiled_program` you should see positive logging info appearing. 
+
+Now lets program the Arduino compatible receiving device, using the example: https://github.com/gioblu/PJON/blob/master/examples/Local/BlinkTest/Receiver/Receiver.ino
+
+Connect the Serial GPIO of your Raspberry Pi with an Arduino Duemilanove/Mega through a level shifter, and enjoy to see as soon as you digit `sudo ./compiled_program` and hit enter the arduino blinking as requested.
