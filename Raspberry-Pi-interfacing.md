@@ -1,2 +1,39 @@
 Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi. Here a simple example:
+```cpp
+#include <inttypes.h>
+#include <stdio.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
+#include <errno.h>
+#include <time.h>
+#include <wiringPi.h>
+#include <wiringSerial.h>
 
+#define RPI true
+#define PJON_INCLUDE_TS true
+#include "PJON/PJON.h"
+
+int main() {
+  printf("PJON instantiation... \n");
+  PJON<ThroughSerial> bus(44);
+
+  printf("Opening serial... \n");
+  int s = serialOpen("/dev/ttyAMA0", 115200);
+  if(s < 0) printf("Serial open fail!");
+  if(wiringPiSetup() == -1) printf("WiringPi setup fail");
+  printf("Setting serial... \n");
+  bus.strategy.set_serial(s);
+
+  printf("Opening bus... \n");
+  bus.begin();
+  printf("Attempting to send a packet... \n");
+  bus.send(44, "B", 1);
+  printf("Attempting to roll bus... \n");
+  bus.update();
+  printf("Attempting to receive from bus... \n");
+  bus.receive();
+  printf("Success... \n");
+  return 0;
+};
+```
