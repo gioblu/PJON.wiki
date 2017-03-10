@@ -1,6 +1,6 @@
 Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi.
 
-Create a file, copy inside this basic program and save it as `test1.h`:
+Create a file, copy inside this basic program and save it as `test1.h`.
 ```cpp
 #include <inttypes.h>
 #include <stdio.h>
