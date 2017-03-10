@@ -12,7 +12,10 @@ Create a file, copy inside this basic program and save it as `test1.h`.
 #include <wiringPi.h>
 #include <wiringSerial.h>
 
-#define RPI true
+#ifndef RPI
+  #define RPI true
+#endif
+
 #define PJON_INCLUDE_TS true
 #include "PJON/PJON.h"
 
