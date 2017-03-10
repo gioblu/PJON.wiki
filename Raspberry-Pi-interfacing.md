@@ -87,4 +87,4 @@ void loop() {
 };
 ```
 
-Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatible device (crossing the channells) through a level shifter (to save the 3v3 rpi serial port), and enjoy to see the arduino blinking as requested as soon as you digit: `sudo ./compiled_program` and hit enter it.
+Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatible device (crossing the channels) through a level shifter (to save the 3v3 rpi serial port), and enjoy to see the arduino blinking as requested as soon as you digit: `sudo ./compiled_program` and hit enter it.
