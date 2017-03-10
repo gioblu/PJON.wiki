@@ -1,4 +1,4 @@
-Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi.
+Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi. A library providing the low level system related methods is necessary, for now PJON works with the help of `wiringPi`. It is generally already installed in the default raspbian distribution; if in your case is missing, digit `sudo apt-get install wiringPi`, after installation it should work fine.
 
 Create a file, copy inside this basic program and save it as `test.cpp`.
 ```cpp
