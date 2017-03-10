@@ -52,7 +52,7 @@ Now it is necessary to compile `test.cpp` program using `gcc`, open the terminal
 
 You should see a new file called `compiled_program`. 
 
-Digiting: `sudo ./compiled_program` you execute the program and some logging info should appear. 
+Digiting `sudo ./compiled_program` the program is executed and some logging info should appear. 
 
 Now program the receiving Arduino compatible device, using the following sketch: 
 ```cpp
