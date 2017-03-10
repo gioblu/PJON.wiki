@@ -54,7 +54,36 @@ You should see a new file called `compiled_program`.
 
 Digiting: `sudo ./compiled_program` you should see positive logging info appearing. 
 
-Now lets program the Arduino compatible receiving device, using the example: https://github.com/gioblu/PJON/blob/master/examples/Local/BlinkTest/Receiver/Receiver.ino
+Now lets program the Arduino compatible receiving device, using this simple sketch: 
+```cpp
+#include <PJON.h>
+
+// <Strategy name> bus(selected device id)
+PJON<ThroughSerial> bus(44);
+
+void setup() {
+  pinMode(13, OUTPUT);
+  digitalWrite(13, LOW); // Initialize LED 13 to be off
+  Serial.begin(115200);
+  bus.strategy.set_serial(&Serial);
+  bus.begin();
+  bus.set_receiver(receiver_function);
+};
+
+void receiver_function(uint8_t *payload, uint16_t length, const PJON_Packet_Info &packet_info) {
+  /* Make use of the payload before sending something, the buffer where payload points to is
+     overwritten when a new message is dispatched */
+  if(payload[0] == 'B') {
+    digitalWrite(13, HIGH);
+    delay(30);
+    digitalWrite(13, LOW);
+  }
+}
+
+void loop() {
+  bus.receive(1000);
+};
+```
 
 Connect the Serial GPIO of your Raspberry Pi with an Arduino Duemilanove/Mega through a level shifter, and enjoy to see the arduino blinking as requested as soon as you digit: 
 
