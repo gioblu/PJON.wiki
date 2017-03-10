@@ -1,6 +1,6 @@
 Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi.
 
-Create a file, copy inside this basic program and save it as `test1.h`.
+Create a file, copy inside this basic program and save it as `test.cpp`.
 ```cpp
 #include <inttypes.h>
 #include <stdio.h>
@@ -42,3 +42,5 @@ int main() {
   return 0;
 };
 ```
+After you have created the file be sure to include in the same directory the PJON library directory.
+At this point it is necessary to compile `test.cpp` program using `gcc`. Open the terminal and navigate to the directory where you created `test.cpp`, then digit `gcc test.cpp -o compiled_program -std=c++11 -lwiringPi`. You should see a new file called `compiled_program`. Digiting `sudo ./compiled_program` if all goes well, you should see positive logging info appearing. Grab a level shifter and connect the Serial GPIO of your Raspberry Pi to exchange PJON packets with Arduino compatible devices.
