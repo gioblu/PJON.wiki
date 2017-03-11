@@ -90,4 +90,4 @@ void loop() {
   bus.receive(1000);
 };
 ```
-The Arduino should blink as requested as soon as you type: `sudo ./compiled_program` and hit enter.
+The Arduino should blink as soon as you type: `sudo ./compiled_program` and hit enter.
