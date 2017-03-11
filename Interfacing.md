@@ -16,6 +16,9 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | ESP8266  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
 | Teensy  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
 | Raspberry Pi  | N/A  | N/A  | N/A | stable | N/A  | N/A  |
+
+**stable**: working properly, **N/A**: still untested / not ported
+
 If you have added a porting or this table is not coherent with your test results, please, report it!
 
 Visit the links below to get detailed info on a particular setup:
