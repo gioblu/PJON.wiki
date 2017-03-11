@@ -16,7 +16,7 @@ PJON is designed to be as user friendly and less technical as possible to be fas
 | ESP8266  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
 | Teensy  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
 | Raspberry Pi  | N/A  | N/A  | N/A | stable | N/A  | N/A  |
-If you have added a porting or this graph is not coherent with your test results open an issue and discuss with us about it!
+If you have added a porting or this graph is not coherent with your test results, please, open an issue!
 
 Visit the architecture dedicated sections to get detailed info on your setup:
 - [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
