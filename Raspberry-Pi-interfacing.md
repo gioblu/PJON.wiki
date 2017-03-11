@@ -90,4 +90,4 @@ void loop() {
   bus.receive(1000);
 };
 ```
-Enjoy to see the arduino blinking as requested as soon as you type: `sudo ./compiled_program` and hit enter it.
+Enjoy to see the arduino blinking as requested as soon as you type: `sudo ./compiled_program` and hit enter.
