@@ -2,7 +2,7 @@
 
 PJON is designed to be as user friendly and less technical as possible to be fastly mastered also by new users.
 
-Here an updated compatibility table:
+#### Compatibility table
 
 |    Device     |      AS       |       OS      |      SWBB     |       TS      |     ETCP      |     LUDP      |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------  | ------------  |
