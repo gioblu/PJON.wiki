@@ -1,6 +1,6 @@
 ![PJON Interfacing](http://www.gioblu.com/PJON/PJON-makers.jpg)
 
-PJON is designed to be as user friendly and less technical as possible to be fastly mastered also by new users.
+PJON is designed to be user friendly and simple to be fastly mastered also by entry level users.
 
 #### Compatibility table
 
