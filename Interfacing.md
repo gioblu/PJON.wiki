@@ -18,7 +18,7 @@ PJON is designed to be as user friendly and less technical as possible to be fas
 | Raspberry Pi  | N/A  | N/A  | N/A | stable | N/A  | N/A  |
 If you have added a porting or this table is not coherent with your test results, please, report it!
 
-Visit the architecture dedicated sections to get detailed info on your setup:
+Visit the links below to get detailed info on a particular setup:
 - [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
 - [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
 - [Raspberry Pi interfacing](https://github.com/gioblu/PJON/wiki/Raspberry-Pi-interfacing)
