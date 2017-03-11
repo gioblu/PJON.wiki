@@ -10,6 +10,7 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | Arduino Nano  | stable  | stable  | stable  | stable  | stable  | stable  |
 | Arduino Uno  | stable  | stable  | stable  | stable  | stable  | stable  |
 | Arduino Leonardo  | N/A  | stable  | stable  | stable  | stable  | stable  |
+| Arduino Micro  | N/A  | stable  | stable  | stable  | stable  | stable  |
 | Arduino Mega  | N/A  | stable  | stable  | stable  | stable  | stable  |
 | Arduino Due  | N/A  | N/A  | N/A  | stable | N/A  | N/A  |
 | ATtiny85  | N/A  | N/A  | stable  | N/A | N/A  | N/A  |
