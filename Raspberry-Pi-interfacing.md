@@ -1,6 +1,9 @@
-Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a linux machine directly. For now only the ThoughSerial strategy has been ported for Raspberry Pi. A library providing the low level methods is necessary, for now PJON works using `wiringPi` that should be already installed in the default raspbian distribution. 
+Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a Raspberry Pi (or more generally on a Linux machine). For now only the ThoughSerial strategy has been ported for Raspberry Pi. A library providing the low level methods is necessary, for now PJON works using `wiringPi` that should be already installed in the default raspbian distribution. 
 
 If in your case is missing, digit `sudo apt-get install wiringPi`.
+
+Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatible device (crossing the channels) through a level shifter not to damage the 3v3 rpi serial port.
+![image](http://www.pjon.org/assets/images/PJON-RPI-UNO-level-shifter.jpg)
 
 Create a file, copy inside the following program and save it as `test.cpp`.
 ```cpp
@@ -86,5 +89,4 @@ void loop() {
   bus.receive(1000);
 };
 ```
-
-Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatible device (crossing the channels) through a level shifter (to save the 3v3 rpi serial port), and enjoy to see the arduino blinking as requested as soon as you digit: `sudo ./compiled_program` and hit enter it.
+Enjoy to see the arduino blinking as requested as soon as you digit: `sudo ./compiled_program` and hit enter it.
