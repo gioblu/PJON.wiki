@@ -3,6 +3,7 @@ Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/m
 If in your case is missing, digit `sudo apt-get install wiringPi`.
 
 Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatible device (crossing the channels) through a level shifter not to damage the 3v3 rpi serial port.
+
 ![image](http://www.pjon.org/assets/images/PJON-RPI-UNO-level-shifter.jpg)
 
 Create a file, copy inside the following program and save it as `test.cpp`.
