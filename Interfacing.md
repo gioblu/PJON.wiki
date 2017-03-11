@@ -15,8 +15,8 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | Arduino Due  | N/A  | N/A  | N/A  | stable | N/A  | N/A  |
 | ATtiny85  | N/A  | N/A  | stable  | N/A | N/A  | N/A  |
 | ESP8266  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
-| Teensy  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
 | Raspberry Pi  | N/A  | N/A  | N/A | stable | N/A  | N/A  |
+| Teensy  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
 
 **stable**: working properly, **N/A**: still untested / not ported
 
