@@ -1,6 +1,6 @@
 Thanks to the addition of the [interfaces](https://github.com/gioblu/PJON/tree/master/interfaces), it is finally possible to use PJON on a Raspberry Pi (or more generally on a Linux machine). For now only the ThoughSerial strategy has been ported for Raspberry Pi. A library providing the low level methods is necessary, for now PJON works using `wiringPi` that should be already installed in the default raspbian distribution. 
 
-If in your case it is missing, digit `sudo apt-get install wiringPi`.
+If in your case it is missing, type `sudo apt-get install wiringPi`.
 
 Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatible device (crossing the channels) through a level shifter not to damage the 3v3 rpi serial port.
 
@@ -50,13 +50,13 @@ int main() {
 ```
 After you have created the file be sure to include in the same directory the PJON library directory.
 
-Now it is necessary to compile `test.cpp` program using `gcc`, open the terminal and navigate to the directory where you created `test.cpp`, then digit: 
+Now it is necessary to compile `test.cpp` program using `gcc`, open the terminal and navigate to the directory where you created `test.cpp`, then type: 
 
 `gcc test.cpp -o compiled_program -std=c++11 -lwiringPi` 
 
 You should see a new file called `compiled_program`. 
 
-Digiting `sudo ./compiled_program` the program is executed and some logging info should appear. 
+Typing `sudo ./compiled_program` the program is executed and some logging info should appear. 
 
 Now program the receiving Arduino compatible device, using the following sketch: 
 ```cpp
@@ -90,4 +90,4 @@ void loop() {
   bus.receive(1000);
 };
 ```
-Enjoy to see the arduino blinking as requested as soon as you digit: `sudo ./compiled_program` and hit enter it.
+Enjoy to see the arduino blinking as requested as soon as you type: `sudo ./compiled_program` and hit enter it.
