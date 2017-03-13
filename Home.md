@@ -22,7 +22,7 @@ PJON is a tool created to simplify communication between devices and network eng
 
 **[SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)** | **Medium:** Wire | **Pins used:** 1 or 2
 
-SoftwareBitBang is the default data link layer strategy used by PJON and it is based on `micros()` and `delayMicroseconds()`. It needs 1 or optionally 2 wires and no additional hardware to handle communication with a software emulated implementation. It supports a star configuration network with many devices transmitting and receiving over the same 1 or 2 wires. It is designed to have a small memory footprint and to be extremely resilient to interference and timing inaccuracies. It works with most of the Arduino compatible boards. 
+SoftwareBitBang is the default data link layer used by PJON and it is based on `micros()` and `delayMicroseconds()`. It needs 1 or optionally 2 wires and no additional hardware to handle communication with a software emulated implementation. It supports a star configuration network with many devices transmitting and receiving over the same 1 or 2 wires. It is designed to have a small memory footprint and to be extremely resilient to interference and timing inaccuracies. It works with most of the Arduino compatible boards. 
 
 **[AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)** | **Medium:** Light |
 **Pins used:** 1 (analog) or 2 (analog + digital)
