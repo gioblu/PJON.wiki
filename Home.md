@@ -20,6 +20,10 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 ### Why PJON?
 PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 6 strategies available to communicate data with PJON on various media:
 
+**[SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)** | **Medium:** Wire | **Pins used:** 1 or 2
+
+SoftwareBitBang is the default data link layer strategy used by PJON and it is based on `micros()` and `delayMicroseconds()`. It needs 1 or optionally 2 wires and no additional hardware to handle communication with a software emulated implementation. It supports a star configuration network with many devices transmitting and receiving over the same 1 or 2 wires. It is designed to have a small memory footprint and to be extremely resilient to interference and timing inaccuracies. It works with most of the Arduino compatible boards. 
+
 **[AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)** | **Medium:** Light |
 **Pins used:** 1 (analog) or 2 (analog + digital)
 
@@ -37,10 +41,6 @@ With the LocalUDP PJON strategy, multiple devices with Ethernet ports can use PJ
 **Pins used:** 1 or 2
 
 Oversampling strategy comes from the [PJON_ASK](https://github.com/gioblu/PJON_ASK) repository, and it was integrated in the PJON repository from version 3.0 beta, as a data link layer strategy. Bits are over-sampled to have high resilience in high interference scenarios, like using an ASK/FSK cheap radio transceivers in an urban environment. It is tested effectively with many versions of the ASK/FSK 315/433Mhz modules available on the market with up to 5km range, but it works nominally also through wires and the human body.
-
-**[SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)** | **Medium:** Wire | **Pins used:** 1 or 2
-
-SoftwareBitBang is the default data link layer strategy used by the PJON template object. This implementation is based on `micros()` and `delayMicroseconds()`. It makes no use of dedicated timers or interrupt driven strategies to handle communication. It is designed to have a small memory footprint and to be extremely resilient to interference and timing inaccuracies. Thanks to the use of a dedicated digitalWriteFast library, can be achieved fast and reliable cross-architecture communication through one or two pins.
 
 **[ThroughSerial](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)** | **Medium:** Hardware Serial port |
 **Pins used:** 2
