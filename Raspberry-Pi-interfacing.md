@@ -81,7 +81,7 @@ void receiver_function(
 ) {
   if(payload[0] == 'B') {
     digitalWrite(13, HIGH);
-    delay(30);
+    delay(5);
     digitalWrite(13, LOW);
   }
 }
