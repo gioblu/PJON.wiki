@@ -23,4 +23,3 @@
   * [ModuleInterface](https://github.com/fredilarsen/ModuleInterface)
   * [PJON-python](https://github.com/Girgitt/PJON-python)
   * [saleae-pjon-protocol-analyzer](https://github.com/aperepel/saleae-pjon-protocol-analyzer)
-+ [Press](https://github.com/gioblu/PJON/wiki/Press)
