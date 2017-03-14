@@ -2,6 +2,13 @@
 
 PJON is designed to be user friendly and simple to be fastly mastered also by entry level users.
 
+Visit the links below to get detailed info on a particular setup:
+- [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
+- [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
+- [Raspberry Pi interfacing](https://github.com/gioblu/PJON/wiki/Raspberry-Pi-interfacing)
+- [Deal with interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference)
+- [Troubleshooting](https://github.com/gioblu/PJON/wiki/Troubleshooting)
+
 #### Compatibility table
 
 |    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)      |
@@ -29,13 +36,6 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 - **LU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
 
 If you have added a porting or this table is not coherent with your test results, please, report it!
-
-Visit the links below to get detailed info on a particular setup:
-- [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
-- [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
-- [Raspberry Pi interfacing](https://github.com/gioblu/PJON/wiki/Raspberry-Pi-interfacing)
-- [Deal with interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference)
-- [Troubleshooting](https://github.com/gioblu/PJON/wiki/Troubleshooting)
 
 [![Join the chat at https://gitter.im/gioblu/PJON](https://badges.gitter.im/gioblu/PJON.svg)](https://gitter.im/gioblu/PJON?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) [![Donate](http://img.shields.io/paypal/donate.png?color=blue)](https://www.paypal.me/PJON)
 
