@@ -1,8 +1,6 @@
 ![PJON Interfacing](http://www.gioblu.com/PJON/PJON-makers.jpg)
 
-PJON is designed to be user friendly and simple to be fastly mastered also by entry level users.
-
-Visit the links below to get detailed info on a particular setup:
+PJON is designed to be user friendly and simple to be fastly mastered also by entry level users. Visit the links below to get detailed info on a particular setup:
 - [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
 - [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
 - [Raspberry Pi interfacing](https://github.com/gioblu/PJON/wiki/Raspberry-Pi-interfacing)
