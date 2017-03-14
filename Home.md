@@ -59,7 +59,7 @@ After selecting the medium to be used you can start to build your personal bus (
  |_________|        |_|_|__||_|
                       
 ```
-A simple entry level test can be to setup a couple of Arduino Duemilanove / Uno boards connected together with one single wire on both pins 12 as described in the illustration above. When the devices are wired it is possible to test their connectivity sending a packet from device 1 to device 2 and see if device 2 receives it blinking a LED:
+A simple entry level test can be to setup a couple of Arduino Duemilanove / Uno boards connected together with one single wire on both pins 12 as described in the illustration above (also sharing commong ground). When the devices are wired it is possible to test their connectivity sending a packet from device 1 to device 2 and see if device 2 receives it blinking a LED:
 ```cpp
 #include <PJON.h>
 PJON<SoftwareBitBang> bus(1); // <Strategy name> bus(selected device id)
