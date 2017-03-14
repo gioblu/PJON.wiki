@@ -4,22 +4,29 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 
 #### Compatibility table
 
-|    Device     |      AS       |       OS      |      SWBB     |       TS      |     ETCP      |     LUDP      |
+|    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)      |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------  | ------------  |
-| Arduino Duemilanove | stable  | stable  | stable  | stable  | stable  | stable  |
-| Arduino Nano  | stable  | stable  | stable  | stable  | stable  | stable  |
-| Arduino Uno  | stable  | stable  | stable  | stable  | stable  | stable  |
-| Arduino Leonardo  | N/A  | stable  | stable  | stable  | stable  | stable  |
-| Arduino Micro  | N/A  | stable  | stable  | stable  | stable  | stable  |
-| Arduino Mega  | N/A  | stable  | stable  | stable  | stable  | stable  |
-| Arduino Zero  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
-| Arduino Due  | N/A  | N/A  | N/A  | stable | N/A  | N/A  |
-| ATtiny85  | N/A  | N/A  | stable  | N/A | N/A  | N/A  |
-| ESP8266  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
-| Raspberry Pi  | N/A  | N/A  | N/A | stable | N/A  | N/A  |
-| Teensy  | N/A  | N/A  | stable  | stable | N/A  | N/A  |
+| Arduino Duemilanove | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Nano | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Uno | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Leonardo | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Micro | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Mega  | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 |
+| Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 |
+| ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 |
+| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 |
+| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 |
+| Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 |
 
-**stable**: working properly, **N/A**: still untested / not ported
+🌕 working properly - 🌑 still untested / not ported
+
+- **AS** [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)
+- **OS** [OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)
+- **SW** [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)
+- **TS** [ThroughSerial](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)
+- **ET** [EthernetTCP](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)
+- **LU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
 
 If you have added a porting or this table is not coherent with your test results, please, report it!
 
