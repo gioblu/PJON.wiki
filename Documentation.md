@@ -1,8 +1,6 @@
 ![PJON Documentation](http://www.gioblu.com/PJON/PJON-makers.jpg)
 
-PJON is designed to be user friendly and simple to be fastly mastered also by entry level users. 
-
-Visit the dedicated sections to get detailed info:
+PJON is designed to be user friendly and simple to be fastly mastered also by entry level users. Visit the dedicated sections to get detailed info:
 
 - [Addressing](https://github.com/gioblu/PJON/tree/master/documentation/addressing.md)
 - [Configuration](https://github.com/gioblu/PJON/tree/master/documentation/configuration.md)
