@@ -22,28 +22,28 @@ If you detect absent or slow communication speed, a lot of CRC detected mistakes
 
 If you haven't identified the problem or you are a more advanced user, porting a new device / architecture, here you can find a list of common causes of this problem:
 
-####Range 
+#### Range 
 * **Long distance between devices.**
 * Many failed receptions.
 * Many mistakes detected by CRC.
 
 You are probably near the maximum distance range of your system. The most straight-forward solution is to higher transmission power or to use a small capacitor to filter 1s received as 0s because of distance weakened voltage.
 
-####Interference
+#### Interference
 * **Channel detected busy many times.**
 * Many mistakes detected by CRC.
 * Low or absent communication speed.
 
 Device avoids to transmit over noise to ensure correct communication, when the medium is affected by noise, data throughput and communication reliability drops. Because of interference are also detected mistakes by CRC. See the dedicated wiki page [Deal with interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference).
 
-####Timing
+#### Timing
 * **Many failed receptions.**
 * Many mistakes detected by CRC.
 * Low or absent communication speed.
 
 Bad syncronization or timing configuration. If you are porting a new device or architecture try to tweak `BIT_WIDTH`, `BIT_SPACER`, `READ_DELAY` and `ACCEPTANCE` in `PJON.h` and consider that every architecture will execute code with a different timing.
 
-####Execution time
+#### Execution time
 * **Low quality of communication also after tuning / timing tweek.**
 * Many failed receptions.
 * Many CRC detected mistakes.
