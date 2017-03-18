@@ -91,3 +91,5 @@ void loop() {
 };
 ```
 The Arduino should blink as soon as you type `sudo ./compiled_program` and hit enter.
+
+To correctly receive data it may be necessary to disable the serial console, accessing as root to `boot/cmdline.txt` and removing `console=ttyAMA0, 115200`  or `console=serial0, 115200` if present.
