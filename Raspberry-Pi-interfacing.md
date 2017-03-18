@@ -6,6 +6,8 @@ Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatibl
 
 ![image](http://www.pjon.org/assets/images/PJON-RPI-UNO-level-shifter.jpg)
 
+To correctly receive data it may be necessary to disable the serial console, accessing as root to `boot/cmdline.txt` and removing `console=ttyAMA0, 115200`  or `console=serial0, 115200` if present.
+
 Create a file, copy inside the following program and save it as `test.cpp`.
 ```cpp
 #include <inttypes.h>
@@ -91,5 +93,3 @@ void loop() {
 };
 ```
 The Arduino should blink as soon as you type `sudo ./compiled_program` and hit enter.
-
-To correctly receive data it may be necessary to disable the serial console, accessing as root to `boot/cmdline.txt` and removing `console=ttyAMA0, 115200`  or `console=serial0, 115200` if present.
