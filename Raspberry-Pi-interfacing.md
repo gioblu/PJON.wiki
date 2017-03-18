@@ -6,7 +6,7 @@ Connect the Serial GPIO TX and RX of your Raspberry Pi with an Arduino compatibl
 
 ![image](http://www.pjon.org/assets/images/PJON-RPI-UNO-level-shifter.jpg)
 
-To correctly receive data on RPI's side it may be necessary to disable the serial console, accessing as root to `boot/cmdline.txt` and removing `console=ttyAMA0, 115200`  or `console=serial0, 115200` if present.
+To correctly receive data on Raspberry Pi it may be necessary to disable the serial console, accessing as root to `boot/cmdline.txt` and removing `console=ttyAMA0, 115200`  or `console=serial0, 115200` if present.
 
 Create a file, copy inside the following program and save it as `test.cpp`.
 ```cpp
