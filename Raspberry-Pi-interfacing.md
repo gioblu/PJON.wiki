@@ -10,15 +10,15 @@ To correctly receive data on Raspberry Pi it may be necessary to disable the ser
 
 Create a file, copy inside the following program and save it as `test.cpp`.
 ```cpp
-#include <inttypes.h>
-#include <stdio.h>
-#include <stdint.h>
-#include <stdlib.h>
-#include <string.h>
-#include <errno.h>
-#include <time.h>
-#include <wiringPi.h>
-#include <wiringSerial.h>
+  // For printf used below
+  #include <stdio.h> 
+  // PJON library
+  #include <inttypes.h>  
+  #include <stdlib.h>
+  #include <string.h>
+  // RPI serial interface
+  #include <wiringPi.h> 
+  #include <wiringSerial.h>
 
 #ifndef RPI
   #define RPI true
