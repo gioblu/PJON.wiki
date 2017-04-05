@@ -29,7 +29,7 @@ Create a file, copy inside the following program and save it as `test.cpp`.
 
 int main() {
   printf("PJON instantiation... \n");
-  PJON<ThroughSerial> bus(44);
+  PJON<ThroughSerial> bus(45);
 
   printf("Opening serial... \n");
   int s = serialOpen("/dev/ttyAMA0", 115200);
