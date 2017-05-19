@@ -9,7 +9,7 @@
 + [Interfacing](https://github.com/gioblu/PJON/wiki/Interfacing)
   * [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
   * [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
-  * [Raspberry Pi interfacing](https://github.com/gioblu/PJON/wiki/Raspberry-Pi-interfacing)
+  * [Raspberry Pi interfacing](https://github.com/gioblu/PJON/tree/master/examples/RPI/Local/ThroughSerialBlinkTest)
   * [Deal with interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference)
   * [Troubleshooting](https://github.com/gioblu/PJON/wiki/Troubleshooting)
 + [Strategies](https://github.com/gioblu/PJON/tree/master/strategies)
