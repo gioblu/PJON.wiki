@@ -16,7 +16,7 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | Arduino Uno | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
 | Arduino Leonardo | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
 | Arduino Micro | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Mega  | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Mega  | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
 | Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 |
 | Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 |
 | ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 |
