@@ -36,7 +36,7 @@ Device avoids to transmit over noise to ensure correct communication, when the m
 * Many mistakes detected by CRC.
 * Low or absent communication speed.
 
-Bad syncronization or timing configuration. If you are porting a new device or architecture to [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang), [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling) or [OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling) consider that each MCU can need a different timing configuration because of timing discrepancies. Try tweaking `BIT_WIDTH`, `BIT_SPACER`, `READ_DELAY` and `ACCEPTANCE` in `Timing.h`.
+Bad syncronization or timing configuration. If you are porting a new device or architecture to [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang), [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling) or [OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling) consider that each MCU can need a different timing configuration because of clock or system discrepancies. Try tweaking `BIT_WIDTH`, `BIT_SPACER`, `READ_DELAY` and `ACCEPTANCE` in `Timing.h`.
 
 #### Execution time
 * **Low quality of communication also after tuning / timing tweek.**
