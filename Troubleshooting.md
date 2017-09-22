@@ -1,8 +1,14 @@
-Also if PJON is designed to be a really stable, interference and error aware communication Standard, noise can variate enormously because of the environment, the setup and medium you are using as communication channel. PJON single bidirectional medium is not a balanced pair, for this reason long distances and interference sources can affect communication reliability and data throughput.
+Generally, if communication is absent, intermittent or slow, follow through this common list of possible quicks:
+  * If necessary use common ground for each device
+  * Check software pin configuration
+  * Check physical pin wiring connection
+  * Check device id configuration
+  * Other tasks are occupying all the available loop time
+  * Uncorrect packet length passed to `send`
+  * Forgot to call `update()` or `receive()` ? 
+  * If using [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang) add a 1-5MΩ pull-down resistor if not present 
 
-If you have a Saleae Logic Analyzer you will be amazed by [saleae-pjon-protocol-analyzer](https://github.com/aperepel/saleae-pjon-protocol-analyzer) crafted by the user aperepel, it offers a complete analysis suite aware of the Standard functional procedures and symbols.
-
-Pull from PJON's desired implementation repository the master and run the example `NetworkAnalysis`, `SpeedTest` and `ErrorTest`. These 3 sketches are designed to execute a test and respond through the Serial monitor with a benchmark on communication channel performance and reliability:
+If you haven't identified the problem or you are a more advanced user, porting a new device or architecture, pull PJON's latest stable version from this repository and run the `NetworkAnalysis` and `SpeedTest` examples. These 2 tests are designed to benchmark communication channel performance and reliability:
 * Absolute communication speed
 * Practical bandwidth or channel throughput
 * Number of packets sent in the test window
@@ -11,23 +17,12 @@ Pull from PJON's desired implementation repository the master and run the exampl
 * How many times the channel is found busy
 * Accuracy ( packets sent / packets received with mistakes ratio)
 
-If you detect absent or slow communication speed, a lot of CRC detected mistakes and / or channel often busy, here you can find a list of really common issues that can lead to this problem:
-  * If necessary (i.e. wire / conductive medium) use common ground for every device.
-  * Pin configuration in your code.
-  * Physical wiring to the pin.
-  * Device ID configuration in your code.
-  * Other tasks are occupying all the available loop time.
-  * Uncorrect packet length passed to `send()` function
-  * Forgot the `update()` or `receive()` function in loop ;)  
-
-If you haven't identified the problem or you are a more advanced user, porting a new device / architecture, here you can find a list of common causes of this problem:
-
 #### Range 
 * **Long distance between devices.**
 * Many failed receptions.
 * Many mistakes detected by CRC.
 
-You are probably near the maximum distance range of your system. The most straight-forward solution is to higher transmission power or to use a small capacitor to filter 1s received as 0s because of distance weakened voltage.
+You are probably near the maximum distance range of your system. The solution can be to higher transmission power if possible.
 
 #### Interference
 * **Channel detected busy many times.**
@@ -41,7 +36,7 @@ Device avoids to transmit over noise to ensure correct communication, when the m
 * Many mistakes detected by CRC.
 * Low or absent communication speed.
 
-Bad syncronization or timing configuration. If you are porting a new device or architecture try to tweak `BIT_WIDTH`, `BIT_SPACER`, `READ_DELAY` and `ACCEPTANCE` in `PJON.h` and consider that every architecture will execute code with a different timing.
+Bad syncronization or timing configuration. If you are porting a new device or architecture to [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang), [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling) or [OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling) consider that each MCU can need a different timing configuration because of timing discrepancies. Try tweaking `BIT_WIDTH`, `BIT_SPACER`, `READ_DELAY` and `ACCEPTANCE` in `Timing.h`.
 
 #### Execution time
 * **Low quality of communication also after tuning / timing tweek.**
@@ -49,4 +44,4 @@ Bad syncronization or timing configuration. If you are porting a new device or a
 * Many CRC detected mistakes.
 * Low or absent communication speed.
 
-Every architecture needs a different time to execute the same PJON's code, so at the point where it should start to read the first bit of a byte, after initial padding bits, it can be a little shifted in time relatively to the transmitter, and so not able to read correctly the bit sequence. `READ_DELAY` constant in `PJON.h` regulates the correct positioning in every bit of the 8 readings in time. Take in consideration that a still not implemented architecture / device may not be fast enough to run PJON, try using a faster clock or optimize digital I/O (see `digitalWriteFast.h`).
+Every architecture needs a different time to execute PJON, so at the point where it should start to read the first bit of a byte, after initial padding bits, it can be shifted relatively to the transmitter, and so not able to read correctly the bit sequence. `READ_DELAY` constant in `Timing.h` regulates the correct positioning of the 8 readings in each bit. Take in consideration that a still not ported MCU/architecture may not be fast enough to run PJON, try using a faster clock or optimize digital I/O perfomance.
