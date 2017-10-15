@@ -21,11 +21,11 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
 | ATtiny84      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
 | ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
-| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
+| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌕 |
 | Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 | 🌑 |
 | Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
 | Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
-| Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌕 | 🌕 |
+| Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 |
 
 🌕 working properly - 🌑 still untested / not ported
 
