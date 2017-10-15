@@ -9,23 +9,23 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 
 #### Compatibility table
 
-|    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)      |
+|    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)      |     [GU](https://github.com/gioblu/PJON/tree/master/strategies/GlobalUDP)      |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------  | ------------  |
-| Arduino Duemilanove | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Nano | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Uno | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Leonardo | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Micro | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Mega  | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 |
-| Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 |
-| ATtiny84      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 |
-| ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 |
-| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 |
-| Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 |
-| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 |
-| Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 |
-| Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 |
+| Arduino Duemilanove | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Nano | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Uno | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Leonardo | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Micro | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Mega  | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
+| Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
+| ATtiny84      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
+| ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
+| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
+| Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 | 🌑 |
+| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
+| Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
+| Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
 
 🌕 working properly - 🌑 still untested / not ported
 
@@ -35,6 +35,7 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 - **TS** [ThroughSerial](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)
 - **ET** [EthernetTCP](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)
 - **LU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
+- **GU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
 
 If you have added a porting or this table is not coherent with your test results, please, report it!
 
