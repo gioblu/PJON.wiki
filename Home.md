@@ -10,13 +10,14 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 - PJON Dynamic addressing [v0.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-dynamic-addressing-specification-v0.1.md)
 
 #### PJDL (Padded Jittering Data Link) specification
-- PJDL [v1.1](https://github.com/gioblu/PJON/blob/master/strategies/SoftwareBitBang/specification/PJDL-specification-v1.1.md)
-- PJDLR [v1.1](https://github.com/gioblu/PJON/blob/master/strategies/OverSampling/specification/PJDLR-specification-v1.1.md)
+- PJDL [v2.0](https://github.com/gioblu/PJON/blob/master/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md)
+- PJDLR [v2.0](https://github.com/gioblu/PJON/blob/master/strategies/OverSampling/specification/PJDLR-specification-v2.0.md)
+- PJDLS [v1.0](https://github.com/gioblu/PJON/blob/master/strategies/AnalogSamplingspecification/PJDLS-specification-v1.0.md)
+- TSDL [v1.0](https://github.com/gioblu/PJON/blob/master/strategies/ThroughSerial/specification/TSDL-specification-v1.0.md)
 
 #### Compliant tools
 - [ModuleInterface](https://github.com/fredilarsen/ModuleInterface) by Fred Larsen
 - [PJON-python](https://github.com/Girgitt/PJON-python) by Zbigniew Zasieczny
-- [saleae-pjon-protocol-analyzer](https://github.com/aperepel/saleae-pjon-protocol-analyzer) by Andrew Grande
 
 ### Why PJON?
 PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 6 strategies available to communicate data with PJON on various media:
