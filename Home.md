@@ -8,8 +8,6 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 - PJON [v1.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-specification-v1.1.md)
 - PJON Acknowledge [v0.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-acknowledge-specification-v0.1.md)
 - PJON Dynamic addressing [v0.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-dynamic-addressing-specification-v0.1.md)
-
-#### PJDL (Padded Jittering Data Link) specification
 - PJDL [v2.0](https://github.com/gioblu/PJON/blob/master/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md)
 - PJDLR [v2.0](https://github.com/gioblu/PJON/blob/master/strategies/OverSampling/specification/PJDLR-specification-v2.0.md)
 - PJDLS [v1.0](https://github.com/gioblu/PJON/blob/master/strategies/AnalogSamplingspecification/PJDLS-specification-v1.0.md)
