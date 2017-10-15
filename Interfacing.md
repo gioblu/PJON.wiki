@@ -35,7 +35,7 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 - **TS** [ThroughSerial](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)
 - **ET** [EthernetTCP](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)
 - **LU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
-- **GU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
+- **GU** [GlobalUDP](https://github.com/gioblu/PJON/tree/master/strategies/GlobalUDP)
 
 If you have added a porting or this table is not coherent with your test results, please, report it!
 
