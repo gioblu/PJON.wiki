@@ -5,13 +5,13 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 [![Join the chat at https://gitter.im/gioblu/PJON](https://badges.gitter.im/gioblu/PJON.svg)](https://gitter.im/gioblu/PJON?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) [![Donate](https://img.shields.io/badge/DONATE-Paypal-green.svg)](https://www.paypal.me/PJON)
 
 #### PJON (Padded Jittering Operative Network) Protocol specification
-- PJON [v1.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-specification-v1.1.md)
-- PJON Acknowledge [v0.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-acknowledge-specification-v0.1.md)
-- PJON Dynamic addressing [v0.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-dynamic-addressing-specification-v0.1.md)
-- PJDL [v2.0](https://github.com/gioblu/PJON/blob/master/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md)
-- PJDLR [v2.0](https://github.com/gioblu/PJON/blob/master/strategies/OverSampling/specification/PJDLR-specification-v2.0.md)
-- PJDLS [v1.0](https://github.com/gioblu/PJON/blob/master/strategies/AnalogSamplingspecification/PJDLS-specification-v1.0.md)
-- TSDL [v1.0](https://github.com/gioblu/PJON/blob/master/strategies/ThroughSerial/specification/TSDL-specification-v1.0.md)
+- [PJON v2.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-specification-v2.0.md)
+- [PJON Acknowledge v1.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-acknowledge-specification-v1.0.md)
+- [PJON Dynamic addressing v1.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-dynamic-addressing-specification-v1.0.md)
+- [PJDL v2.0](https://github.com/gioblu/PJON/blob/master/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md)
+- [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/strategies/OverSampling/specification/PJDLR-specification-v2.0.md)
+- [PJDLS v1.0](https://github.com/gioblu/PJON/blob/master/strategies/AnalogSamplingspecification/PJDLS-specification-v1.0.md)
+- [TSDL v1.0](https://github.com/gioblu/PJON/blob/master/strategies/ThroughSerial/specification/TSDL-specification-v1.0.md)
 
 #### Compliant tools
 - [ModuleInterface](https://github.com/fredilarsen/ModuleInterface) by Fred Larsen
