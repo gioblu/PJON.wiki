@@ -23,7 +23,7 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
 | ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌕 |
 | Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 | 🌑 |
-| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
+| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 |
 | Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌕 | 🌕 |
 | Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 |
 
