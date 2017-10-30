@@ -36,6 +36,10 @@ With the EthernetTCP PJON strategy, multiple devices with Ethernet ports can use
 
 With the LocalUDP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a local subnet, wired or over WiFi or both.
 
+**[GlobalUDP](https://github.com/gioblu/PJON/tree/master/strategies/GlobalUDP)** | **Medium:** Ethernet port, wired or WiFi
+
+With the GlobalUDP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a LAN, WAN or across the internet.
+
 **[OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)** | **Medium:** Radio, Wire |
 **Pins used:** 1 or 2
 
