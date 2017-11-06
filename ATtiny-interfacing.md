@@ -1,9 +1,9 @@
 AVR ATtiny microcontroller family is a really interesting and compact platform supported by PJON [Arduino compatible implementation](https://github.com/gioblu/PJON).
 
-#### How to program ATtiny 45/85
+#### How to program ATtiny44/44A/84/84A/45/85
 You physically need at least one ATtiny microcontroller, a breadboard, some jumpers and an Arduino duemilanove / Uno used as an Arduino ISP programmer. Follow [High-Low Tech tutorial](http://highlowtech.org/?p=1706) by David Mellis and get the last version of the [attiny repository](https://github.com/damellis/attiny).
 
-#### Use PJON with ATtiny45/85 with external oscillator
+#### Use PJON with ATtiny44/44A/84/84A/45/85 with external oscillator
 Because of the internal clock's lack of precision, with some ATtiny85 in particular, low communication performance can be detected; extended tests proven the ATtiny internal clock to be extremely inaccurate (timing inconsistency between two identical ATtiny85 can be detected). Here is an example how it works with external 16 MHz oscillator.
 
 ![image](http://www.gioblu.com/PJON/PJON-ATtiny85-16mhz-external.png)
@@ -53,3 +53,5 @@ void loop() {
 
 ```
 If all works properly you should see the Arduino Duemilanove/Uno/Nano blinking quickly and regularly.
+
+Take a look to the [LEDAR](https://github.com/gioblu/PJON/tree/master/devices/sensors/LEDAR) device to see a PJON application example using this microcontroller.
