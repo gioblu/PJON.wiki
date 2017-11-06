@@ -52,6 +52,4 @@ void loop() {
 };
 
 ```
-If all works properly you should see the Arduino Duemilanove/Uno/Nano blinking quickly and regularly.
-
-Take a look to the [LEDAR](https://github.com/gioblu/PJON/tree/master/devices/sensors/LEDAR) device to see a PJON application example using this microcontroller.
+If all works properly you should see the Arduino Duemilanove/Uno/Nano blinking quickly and regularly. Take a look to the [LEDAR](https://github.com/gioblu/PJON/tree/master/devices/sensors/LEDAR) device to see a PJON application example using this microcontroller.
