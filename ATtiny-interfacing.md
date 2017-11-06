@@ -13,7 +13,8 @@ Avoid using the packet handler, or the use `update` or `send` functions, use onl
 This sketch demonstrates continuous data transmission from an Arduino to an ATtiny84/84A/85, Arduino blinks if an acknowledgment from ATtiny is received.
 ```cpp
 #include <PJON.h>
-PJON<SoftwareBitBang> bus(1); // <Strategy name> bus(selected device id)
+// <Strategy name> bus(selected device id)
+PJON<SoftwareBitBang> bus(1); 
 
 void setup() {
   pinMode(13, OUTPUT);
