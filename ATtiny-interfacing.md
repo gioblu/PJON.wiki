@@ -8,53 +8,48 @@ Because of the internal clock's lack of precision, with some ATtiny85 in particu
 
 ![image](http://www.gioblu.com/PJON/PJON-ATtiny85-16mhz-external.png)
 
-This is the sketch for Arduino UNO:
+Avoid using the packet handler, or the use `update` or `send` functions, use only `send_packet` or `send_packet_blocking` along with `receive` instead. Consider defining `PJON_MAX_PACKETS` with a value of 0 to free memory from the unused packet buffer and define `PJON_PACKET_MAX_LENGTH` with a value fitting your application requirements:
+
+This sketch demonstrates continuous data transmission from an Arduino to an ATtiny84/84A/85, Arduino blinks if an acknowledgment from ATtiny is received.
 ```cpp
 #include <PJON.h>
 PJON<SoftwareBitBang> bus(1); // <Strategy name> bus(selected device id)
-#define LED 13
+
 void setup() {
-  pinModeFast(LED, OUTPUT);
-  digitalWriteFast(LED, LOW);
+  pinMode(13, OUTPUT);
+  digitalWrite(13, LOW);
   bus.strategy.set_pin(12);
-  bus.include_sender_info(false);
   bus.begin();
 }
+
 void loop() {  
-  digitalWrite(LED, HIGH);
-  delay(30);
-  digitalWrite(LED, LOW);
-  bus.send_packet_blocking(2, "B",1);
-  delay(30);
+  if(bus.send_packet_blocking(2, "B",1) == PJON_ACK) {
+    digitalWrite(13, HIGH);
+    delay(10);
+    digitalWrite(13, LOW);
+    delay(100);
+  }
 };
 
 ```
 This is the sketch for ATtiny85:
 ```cpp
+// Max 10 characters packet (including overhead)
+#define PJON_PACKET_MAX_LENGTH 10 
+// Avoid using packet buffer
+#define PJON_MAX_PACKETS        0
 #include <PJON.h>
-PJON<SoftwareBitBang> bus(2); // <Strategy name> bus(selected device id)
-#define LED 0
+// <Strategy name> bus(selected device id)
+PJON<SoftwareBitBang> bus(2);
+ 
 void setup() {
-  pinModeFast(LED, OUTPUT);
-  digitalWriteFast(LED, LOW);
   bus.strategy.set_pin(2);
-  bus.include_sender_info(false);
   bus.begin();
-  bus.set_receiver(receiver_function);
-};
-
-void receiver_function(
-  uint8_t *payload, 
-  uint16_t length, 
-  const PJON_Packet_Info &packet_info
-) {
-  digitalWrite(LED, HIGH);
-  delay(30);
-  digitalWrite(LED, LOW);
 }
 
 void loop() {
-  bus.receive(1000);
+  bus.receive();
 };
 
 ```
+If all works properly you should see the Arduino Duemilanove/Uno/Nano blinking quickly and regularly.
