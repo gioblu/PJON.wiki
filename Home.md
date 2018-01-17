@@ -17,7 +17,7 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 - [PJON-piper](https://github.com/Girgitt/PJON-piper) by Zbigniew Zasieczny
 
 ### Why PJON?
-PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 6 strategies available to communicate data with PJON on various media:
+PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 7 strategies available to communicate data with PJON on various media:
 
 **[SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)** | **Medium:** Wire | **Pins used:** 1 or 2
 
