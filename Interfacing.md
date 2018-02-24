@@ -9,7 +9,7 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 
 #### Compatibility table
 
-|    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)      |     [GU](https://github.com/gioblu/PJON/tree/master/strategies/GlobalUDP)      |
+|    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)      |     [GU](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)      |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------  | ------------  | ------------  |
 | Arduino Duemilanove | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
 | Arduino Nano | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
@@ -29,13 +29,13 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 
 🌕 working properly - 🌑 still untested / not ported
 
-- **AS** [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)
-- **OS** [OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)
-- **SW** [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)
-- **TS** [ThroughSerial](https://github.com/gioblu/PJON/tree/master/strategies/ThroughSerial)
-- **ET** [EthernetTCP](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)
-- **LU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
-- **GU** [GlobalUDP](https://github.com/gioblu/PJON/tree/master/strategies/GlobalUDP)
+- **AS** [AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)
+- **OS** [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
+- **SW** [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
+- **TS** [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
+- **ET** [EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)
+- **LU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)
+- **GU** [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)
 
 If you have added a porting or this table is not coherent with your test results, please, report it!
 
