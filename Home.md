@@ -8,8 +8,8 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 - [PJON v3.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-specification-v3.0.md)
 - [PJON Acknowledge v1.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-acknowledge-specification-v1.0.md)
 - [PJON Dynamic addressing v2.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-dynamic-addressing-specification-v2.0.md)
-- [PJDL v2.0](https://github.com/gioblu/PJON/blob/master/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md) - [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) - [PJDLS v2.0](https://github.com/gioblu/PJON/blob/master/strategies/AnalogSamplingspecification/PJDLS-specification-v2.0.md)
-- [TSDL v2.0](https://github.com/gioblu/PJON/blob/master/strategies/ThroughSerial/specification/TSDL-specification-v2.0.md)
+- [PJDL v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md) - [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) - [PJDLS v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md)
+- [TSDL v2.0](https://github.com/gioblu/PJON/blob/master/strategies/src/ThroughSerial/specification/TSDL-specification-v2.0.md)
 
 #### Compliant tools
 - [ModuleInterface](https://github.com/fredilarsen/ModuleInterface) by Fred Larsen
@@ -19,28 +19,28 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 ### Why PJON?
 PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 7 strategies available to communicate data with PJON on various media:
 
-**[SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang)** | **Medium:** Wire | **Pins used:** 1 or 2
+**[SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)** | **Medium:** Wire | **Pins used:** 1 or 2
 
-SoftwareBitBang is based on micros and delayMicroseconds, needs 1 or optionally 2 wires and no additional hardware to handle one or many to many communication on a single channel or bus. It can be run on cheap and low performance microcontrollers. Bus maximum length is mostly limited by the resistance of the common conductive element used. It has been tested with up to 50m long insulated wires, results demonstrate the same high performance achieved with shorter lengths. It complies with [PJDL v2.0](/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md) data link layer specification. Take a look at the [video introduction](https://www.youtube.com/watch?v=Vg5aSlD-VCU) for a brief showcase of its features.
+SoftwareBitBang is based on micros and delayMicroseconds, needs 1 or optionally 2 wires and no additional hardware to handle one or many to many communication on a single channel or bus. It can be run on cheap and low performance microcontrollers. Bus maximum length is mostly limited by the resistance of the common conductive element used. It has been tested with up to 50m long insulated wires, results demonstrate the same high performance achieved with shorter lengths. It complies with [PJDL v2.0](/strategies/src/SoftwareBitBang/specification/PJDL-specification-v2.0.md) data link layer specification. Take a look at the [video introduction](https://www.youtube.com/watch?v=Vg5aSlD-VCU) for a brief showcase of its features.
 
-**[AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)** | **Medium:** Light |
+**[AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)** | **Medium:** Light |
 **Pins used:** 1 (analog) or 2 (analog + digital)
 
 AnalogSampling is designed to sample digital data using analog readings. It can be used to communicate data wirelessly through light. It is optimized to use a single LED for both data transmission and reception, enabling bidirectional half-duplex communication with a single pair of LEDs (visible light, infrared or ultraviolet) or with any sort of tuned photo-emitter and photo-receiver pair.
 
-**[EthernetTCP](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)** | **Medium:** Ethernet port, wired or WiFi
+**[EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)** | **Medium:** Ethernet port, wired or WiFi
 
 With the EthernetTCP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a LAN, WAN or across the Internet.
 
-**[LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)** | **Medium:** Ethernet port, wired or WiFi
+**[LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)** | **Medium:** Ethernet port, wired or WiFi
 
 With the LocalUDP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a local subnet, wired or over WiFi or both.
 
-**[GlobalUDP](https://github.com/gioblu/PJON/tree/master/strategies/GlobalUDP)** | **Medium:** Ethernet port, wired or WiFi
+**[GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)** | **Medium:** Ethernet port, wired or WiFi
 
 With the GlobalUDP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a LAN, WAN or across the internet.
 
-**[OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling)** | **Medium:** Radio, Wire |
+**[OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)** | **Medium:** Radio, Wire |
 **Pins used:** 1 or 2
 
 Oversampling strategy comes from the [PJON_ASK](https://github.com/gioblu/PJON_ASK) repository, and it was integrated in the PJON repository from version 3.0 beta, as a data link layer strategy. Bits are over-sampled to have high resilience in high interference scenarios, like using an ASK/FSK cheap radio transceivers in an urban environment. It is tested effectively with many versions of the ASK/FSK 315/433Mhz modules available on the market with up to 5km range, but it works nominally also through wires and the human body.
