@@ -8,7 +8,7 @@ In some situations, interference can affect the communication medium; understand
 The third category describes interference that can occur because of unknown sources, the extremely complicated and interrelated behavior of radiation waves often brings impossible to determine the cause (or the sum of causes) of a disturbing signal.
 
 ### Connected hardware related interference
-The most experienced sort of interference is a high chance to find the channel `BUSY`. This happens because the pin is "floating" from a logic state to the other one. This often happens because the bus, and the devices connected to it are acting as a capacitor, often reaching the `HIGH` logical state also in a quiescent state. A fast solution to this problem is the use of a pull-down resistor to discharge the unwanted capacitance build-up in the channel. The correct resistor value to be applied is very variable, depending on the topology and medium used, but is often near to the mega ohm order.
+The most experienced sort of interference is a high chance to find the channel `BUSY`. This happens because the pin is "floating" from a logic state to the other one. This often happens because the bus, and the devices connected to it are acting as an antenna picking up impulses, often reaching the `HIGH` logical state also in a quiescent state. A solution to this problem is the use of a pull-down resistor to discharge the unwanted induced interference build-up in the channel. The correct resistor value to be applied is very variable, depending on the topology, the interference source and the medium used, but is often near to the mega ohm order.
 ```cpp
 I/O PIN ------------------- BUS
                       |
