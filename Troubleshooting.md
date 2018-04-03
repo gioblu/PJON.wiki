@@ -9,4 +9,4 @@ Generally, if communication is absent, intermittent or slow, follow through this
   * Calling `update()` and having defined  `#define PJON_MAX_PACKETS 0`?
   * If using [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang) add a 1-5MΩ pull-down resistor if not present 
 
-If you haven't identified the problem or you are a more advanced user, porting a new device or developing a new strategy see the strategy related sections.
+If you haven't identified the problem or you are a more advanced user, porting a new device or strategy see the strategy related troubleshooting page.
