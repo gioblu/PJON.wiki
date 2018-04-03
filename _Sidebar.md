@@ -13,7 +13,7 @@
   * [WINX86 interfacing](https://github.com/gioblu/PJON/tree/master/examples/WINX86/Local/ThroughSerial/BlinkTest)
   * [Deal with interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference)
   * [Troubleshooting](https://github.com/gioblu/PJON/wiki/Troubleshooting)
-+ [Strategies](https://github.com/gioblu/PJON/tree/master/strategies)
++ [Strategies](https://github.com/gioblu/PJON/tree/master/src/strategies)
   * [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)
   * [LocalUDP](https://github.com/gioblu/PJON/tree/master/strategies/LocalUDP)
   * [EthernetTCP](https://github.com/gioblu/PJON/tree/master/strategies/EthernetTCP)
