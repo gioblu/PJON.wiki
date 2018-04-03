@@ -17,7 +17,7 @@
   * [AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)
   * [LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)
   * [EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)
-  * [OverSampling](https://github.com/gioblu/PJON/tree/master/sc/strategies/OverSampling)
+  * [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
   * [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
   * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
 + [Compliant tools](https://github.com/gioblu/PJON/wiki/Compliant-tools)
