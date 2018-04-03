@@ -23,7 +23,7 @@
     * [Mitigate interference](https://github.com/gioblu/PJON/wiki/Mitigate-interference)
     * [Troubleshooting](https://github.com/gioblu/PJON/wiki/SoftwareBitBang-troubleshooting)
   * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
-    * [HC-12](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/ThroughSerial/HC-12-LocalChat)
+    * [HC-12 interfacing](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/ThroughSerial/HC-12-LocalChat)
   * [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
 + [Compliant tools](https://github.com/gioblu/PJON/wiki/Compliant-tools)
   * [ModuleInterface](https://github.com/fredilarsen/ModuleInterface)
