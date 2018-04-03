@@ -20,7 +20,7 @@
   * [EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)
   * [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
   * [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
-    * [Mitigate interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference)
+    * [Mitigate interference](https://github.com/gioblu/PJON/wiki/Mitigate-interference)
     * [Troubleshooting](https://github.com/gioblu/PJON/wiki/SoftwareBitBang-troubleshooting)
   * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
   * [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
