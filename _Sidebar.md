@@ -22,7 +22,7 @@
   * [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
   * [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
   * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
-  * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
+  * [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
 + [Compliant tools](https://github.com/gioblu/PJON/wiki/Compliant-tools)
   * [ModuleInterface](https://github.com/fredilarsen/ModuleInterface)
   * [PJON-python](https://github.com/Girgitt/PJON-python)
