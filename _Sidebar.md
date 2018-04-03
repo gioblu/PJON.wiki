@@ -21,6 +21,7 @@
   * [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
   * [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
     * [Mitigate interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference)
+    * [Troubleshooting](https://github.com/gioblu/PJON/wiki/SoftwareBitBang-troubleshooting)
   * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
   * [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
 + [Compliant tools](https://github.com/gioblu/PJON/wiki/Compliant-tools)
