@@ -26,7 +26,7 @@ SoftwareBitBang is based on micros and delayMicroseconds, needs 1 or optionally 
 **[AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)** | **Medium:** Light |
 **Pins used:** 1 (analog) or 2 (analog + digital)
 
-AnalogSampling is designed to sample digital data using analog readings. It can be used to communicate data wirelessly through light. It is optimized to use a single LED for both data transmission and reception, enabling bidirectional half-duplex communication with a single pair of LEDs (visible light, infrared or ultraviolet) or with any sort of tuned photo-emitter and photo-receiver pair.
+AnalogSampling is designed to sample digital data using analog readings. It can be used to communicate data wirelessly through light. It is optimized to use a single LED for both data transmission and reception, enabling bidirectional half-duplex communication with a single LED per device (ir, visible, uv) or with any sort of emitter and receiver pair.
 
 **[EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)** | **Medium:** Ethernet port, wired or WiFi
 
