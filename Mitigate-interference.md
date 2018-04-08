@@ -2,7 +2,7 @@
 
 In some situations, interference can affect the communication medium; understanding its source and how to mitigate its effects is a key element to master understanding in electronics and digital communication. 
 
-Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times as `BUSY`, the pin is "floating" from a logic state to the other one. This often happens because the bus, and the devices connected to it are acting as an antenna picking up impulses, often reaching the `HIGH` logical state also if the bus is not in use. AC wiring could induce the 50Hz wave in a SoftwareBitBang bus if close enough (see [video demonstration](https://www.youtube.com/watch?v=0EUNtM_dAFU)). A pull-down resistor is commonly used to discharge the unwanted induced interference. The correct resistor value to be applied is very variable (500 KΩ - 10 MΩ), depending on the bus topology and the interference strength, but is often near to the mega ohm order. To find the correct resistor value run the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and start testing the resistors in descending order until the number of `BUSY` results is around 0.
+Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times as `BUSY`, the pin is "floating" from a logic state to the other one. This often happens because the bus, and the devices connected to it are acting as an antenna picking up impulses, often reaching the `HIGH` logical state also if the bus is not in use. AC wiring could induce the 50Hz wave in a SoftwareBitBang bus if close enough (see [video demonstration](https://www.youtube.com/watch?v=0EUNtM_dAFU)). A pull-down resistor is commonly used to discharge the unwanted induced interference. 
 ```cpp
 I/O PIN ------------------- BUS
                       |
@@ -10,7 +10,7 @@ GND -------[/\/]------/
 
            resistor 500 KΩ - 10 MΩ
 ```
-If interference and or CRC errors are still present, a strong palliative is the use of ferrite beads. Many devices where digital communication is used are equipped with it (see Sony Playstation wired controller). This is often provoked by AC appliances, powerful motors, welders and other devices able to induce strong interference in a SoftwareBitBang bus. 
+The correct resistor value to be applied is very variable (500 KΩ - 10 MΩ), depending on the bus topology and the interference strength, but is often near to the mega ohm order. To find the correct resistor value run the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and start testing the resistors in descending order until the number of `BUSY` results is around 0. If interference and or CRC errors are still present, a strong palliative is the use of ferrite beads. Many devices where digital communication is used are equipped with it (see Sony Playstation wired controller). This is often provoked by AC appliances, powerful motors, welders and other devices able to induce strong interference in a SoftwareBitBang bus. 
 ```cpp
               _______
              |       |
