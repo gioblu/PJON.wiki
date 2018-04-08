@@ -19,7 +19,7 @@ You are probably near the maximum distance range of your system. The solution ca
 * Many mistakes detected by CRC.
 * Low or absent communication speed.
 
-Device avoids to transmit over noise to ensure correct communication, when the medium is affected by noise, data throughput and communication reliability drops. Because of interference are also detected mistakes by CRC. See the dedicated wiki page [Deal with interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference).
+Device avoids to transmit over noise to ensure correct communication, when the medium is affected by noise, data throughput and communication reliability drops. Because of interference are also detected mistakes by CRC. See the dedicated wiki page [Mitigate interference](https://github.com/gioblu/PJON/wiki/Mitigate-interference).
 
 #### Timing
 * **Many failed receptions.**
