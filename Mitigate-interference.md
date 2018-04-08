@@ -10,7 +10,7 @@ GND -------[/\/]------/
 
            resistor 500 KΩ - 10 MΩ
 ```
-The correct resistor value to be applied is very variable (500 KΩ - 10 MΩ), depending on the bus topology and the interference strength, but is often near to the mega ohm order. To find the correct resistor value run the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and start testing the resistors in descending order until the number of `BUSY` results is around 0. If interference and or CRC errors are still present, a strong palliative is the use of ferrite beads. Many devices where digital communication is used are equipped with it (see Sony Playstation wired controller). This is often provoked by AC appliances, powerful electric motors or other devices able to induce interference in a SoftwareBitBang bus. 
+The correct resistor value to be applied is very variable (500 KΩ - 10 MΩ), depending on the bus topology and the interference strength, but is often near to the mega ohm order. To find the correct resistor value run the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and start testing the resistors in descending order until the number of `BUSY` results is around 0. If interference and or CRC errors are still present, a strong palliative is the use of ferrite beads. Many devices where digital communication is used are equipped with it (see Sony Playstation wired controller). This is often provoked by AC appliances, powerful electric motors or other devices. 
 ```cpp
               _______
              |       |
