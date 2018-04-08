@@ -19,6 +19,7 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | Arduino Mega  | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
 | Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
 | Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
+| ATMega1284P   | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
 | ATtiny84/84A  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
 | ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
 | ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌕 |
