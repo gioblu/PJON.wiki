@@ -8,13 +8,13 @@ In some situations, interference can affect the communication medium; understand
 The third category describes interference that can occur because of unknown sources, the extremely complicated and interrelated behavior of radiation waves often brings impossible to determine the cause (or the sum of causes) of a disturbing signal.
 
 ### Connected hardware related interference
-Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times as `BUSY`, the pin is "floating" from a logic state to the other one. This often happens because the bus, and the devices connected to it are acting as an antenna picking up impulses, often reaching the `HIGH` logical state also in a quiescent state. A solution to this problem is the use of a pull-down resistor to discharge the unwanted induced interference. The correct resistor value to be applied is very variable, depending on the topology, the interference source and the medium used, but is often near to the mega ohm order.
+Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times as `BUSY`, the pin is "floating" from a logic state to the other one. This often happens because the bus, and the devices connected to it are acting as an antenna picking up impulses, often reaching the `HIGH` logical state also if the bus is not in use. AC wiring bus could induce the 50Hz wave in a SoftwareBitBang bus if close enough. A pull-down resistor is commonly used to discharge the unwanted induced interference. The correct resistor value to be applied is very variable (500 KΩ - 10 MΩ), depending on the bus topology and the interference strength, but is often near to the mega ohm order.
 ```cpp
 I/O PIN ------------------- BUS
                       |
 GND -------[/\/]------/
 
-           resistor
+           resistor 500 KΩ - 10 MΩ
 ```
 Bandwidth loss related to the system's power consumption is the sign of power supply interference. Never feed devices with shared power supply with highly demanding appliances like servos, motors or actuators. If this is not possible at least position a diode connected to `VIN`, able to block inverse current from the `VIN` pin back to the wire and use a capacitor to fill temporary feeding shortages.
 ```cpp
