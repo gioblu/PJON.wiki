@@ -9,24 +9,25 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 
 #### Compatibility table
 
-|    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)      |     [GU](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)      |
+|    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)      |     [GU](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)      | [TL](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)      |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------  | ------------  | ------------  |
-| Arduino Duemilanove | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Nano | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Uno | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Leonardo | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Micro | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Mega  | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
-| Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 |
-| ATMega1284P   | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
-| ATtiny84/84A  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
-| ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 |
-| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌕 |
-| Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 | 🌑 |
-| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Duemilanove | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Nano | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Uno | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Leonardo | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Micro | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Mega  | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
+| Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
+| Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
+| ATMega1284P   | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
+| ATtiny84/84A  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
+| ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
+| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌕 | 🌑 |
+| Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
+| STM32F103     | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌕 |
+| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
+| Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
+| Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
 
 🌕 working properly - 🌑 still untested / not ported
 
