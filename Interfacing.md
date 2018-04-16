@@ -24,6 +24,8 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 | ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
 | ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌕 | 🌑 |
 | STM32F103     | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌕 |
+| Nucleo L053R8 | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
+| Nucleo F401RE | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
 | Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
 | Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
 | Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
