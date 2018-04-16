@@ -11,7 +11,7 @@
   * [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
   * [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
   * [STM32 Nucleo interfacing](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/ThroughSerial/NucleoBlinkTest) 
- * [Raspberry Pi interfacing](https://github.com/gioblu/PJON/tree/master/examples/RPI/Local/ThroughSerial/BlinkTestReceiver)
+  * [Raspberry Pi interfacing](https://github.com/gioblu/PJON/tree/master/examples/RPI/Local/ThroughSerial/BlinkTestReceiver)
   * [WINX86 interfacing](https://github.com/gioblu/PJON/tree/master/examples/WINX86/Local/ThroughSerial/BlinkTest/Transmitter)
   * [Troubleshooting](https://github.com/gioblu/PJON/wiki/Troubleshooting)
 + [Strategies](https://github.com/gioblu/PJON/tree/master/src/strategies)
