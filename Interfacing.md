@@ -11,27 +11,27 @@ PJON is designed to be user friendly and simple to be fastly mastered also by en
 
 |    Device     |      [AS](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling)       |       [OS](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)      |      [SW](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)     |       [TS](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)      |     [ET](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)      |     [LU](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)      |     [GU](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)      | [TL](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)      |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------  | ------------  | ------------  | ------------  |
-| Arduino Duemilanove | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Nano | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Uno | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Leonardo | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Micro | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Mega  | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 | 🌕 |
-| Arduino Zero  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| Arduino Due   | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| ATMega1284P   | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| ATtiny84/84A  | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| ATtiny85      | 🌑 | 🌑 | 🌕 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| ESP8266       | 🌑 | 🌓 | 🌕 | 🌕 | 🌑 | 🌑 | 🌕 | 🌑 |
-| STM32F103     | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌕 |
-| Nucleo L053R8 | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| Nucleo F401RE | 🌑 | 🌑 | 🌑 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| Teensy        | 🌑 | 🌑 | 🌓 | 🌕 | 🌑 | 🌑 | 🌑 | 🌑 |
-| Raspberry Pi  | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
-| Windows X86   | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
-| Linux         | 🌑 | 🌑 | 🌑 | 🌕 | 🌕 | 🌕 | 🌕 | 🌑 |
+| Arduino Duemilanove | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Arduino Nano | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Arduino Uno | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Arduino Leonardo | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Arduino Micro | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Arduino Mega  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Arduino Zero  | ❌ | ❌ | ✔️ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Arduino Due   | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| ATMega1284P   | ❌ | ❌ | ✔️ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| ATtiny84/84A  | ❌ | ❌ | ✔️ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| ATtiny85      | ❌ | ❌ | ✔️ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| ESP8266       | ❌ | ❌ | ✔️ | ✔️ | ❌ | ❌ | ✔️ | ❌ |
+| STM32F103     | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ✔️ |
+| Nucleo L053R8 | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Nucleo F401RE | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Teensy        | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
+| Raspberry Pi  | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
+| Windows X86   | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
+| Linux         | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 
-🌕 working properly - 🌑 still untested / not ported
+✔️ compatible - ❌ not compatible
 
 - **AS** [AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)
 - **OS** [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
