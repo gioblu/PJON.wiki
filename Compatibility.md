@@ -35,6 +35,6 @@ PJON operates using many data-links and a lot of work has been done to make it c
 - **ET** [EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)
 - **LU** [LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)
 - **GU** [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)
-- **TS** [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
+- **TL** [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
 
 If you have added a porting or this table is not coherent with your test results, please, report it!
