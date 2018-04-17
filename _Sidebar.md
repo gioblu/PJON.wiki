@@ -7,7 +7,7 @@
   * [Error handling](https://github.com/gioblu/PJON/tree/master/documentation/error-handling.md)
   * [IO pins setup](https://github.com/gioblu/PJON/tree/master/documentation/io-setup.md)
   * [Routing](https://github.com/gioblu/PJON/tree/master/documentation/routing.md)
-+ [Interfacing](https://github.com/gioblu/PJON/wiki/Interfacing)
++ [Compatibility](https://github.com/gioblu/PJON/wiki/Compatibility)
   * [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
   * [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
   * [Nucleo interfacing](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/ThroughSerial/NucleoBlinkTest) 
