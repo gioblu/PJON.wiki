@@ -1,11 +1,6 @@
-![PJON Interfacing](http://www.gioblu.com/PJON/PJON-makers.jpg)
+![PJON compatibility](http://www.gioblu.com/PJON/PJON-makers.jpg)
 
-PJON is designed to be user friendly and simple to be fastly mastered also by entry level users. Visit the links below to get detailed info on a particular setup:
-- [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
-- [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
-- [Raspberry Pi interfacing](https://github.com/gioblu/PJON/wiki/Raspberry-Pi-interfacing)
-- [Deal with interference](https://github.com/gioblu/PJON/wiki/Deal-with-interference)
-- [Troubleshooting](https://github.com/gioblu/PJON/wiki/Troubleshooting)
+PJON operates using many data-links and a lot of work has been done to make it compatible with most platforms and architectures.
 
 #### Compatibility table
 
