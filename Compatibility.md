@@ -37,7 +37,3 @@ PJON operates using many data-links and a lot of work has been done to make it c
 - **GU** [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)
 
 If you have added a porting or this table is not coherent with your test results, please, report it!
-
-[![Join the chat at https://gitter.im/gioblu/PJON](https://badges.gitter.im/gioblu/PJON.svg)](https://gitter.im/gioblu/PJON?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) [![Donate](https://img.shields.io/badge/DONATE-Paypal-green.svg)](https://www.paypal.me/PJON)
-
-Feel free to write me personally [gioscarab@gmail.com](mailto:gioscarab@gmail.com)
