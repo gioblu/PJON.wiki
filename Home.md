@@ -70,7 +70,7 @@ PJON<SoftwareBitBang> bus(1); // <Strategy name> bus(selected device id)
 void setup() {
   bus.strategy.set_pin(12);
   bus.begin();
-  bus.send_repeatedly(2, "B", 1, 1000000); // Send B to device 44 every second
+  bus.send_repeatedly(2, "B", 1, 1000000); // Send B to device 2 every second
 }
 
 void loop() {
@@ -92,7 +92,7 @@ void setup() {
 
 void receiver_function(
   uint8_t *payload, 
-  uint8_t length, 
+  uint16_t length, 
   const PJON_Packet_Info &packet_info
 ) {
   if(payload[0] == 'B') {
