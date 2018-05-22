@@ -1,8 +1,6 @@
 ![PJON Interference wiki](http://www.gioblu.com/PJON/PJON-radio.jpg)
 
-In some situations, interference can affect the communication medium; understanding its source and how to mitigate its effects is a key element to master understanding in electronics and digital communication. 
-
-Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times as `BUSY`, the pin is "floating" from a logic state to the other one. This often happens because the bus, and the devices connected to it are acting as an antenna picking up impulses, often reaching the `HIGH` logical state also if the bus is not in use. AC wiring could induce the 50Hz wave in a SoftwareBitBang bus if close enough (see [video demonstration](https://www.youtube.com/watch?v=0EUNtM_dAFU)). A pull-down resistor is commonly used to discharge the unwanted induced interference. 
+Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times **busy**, this means that the bus is acting as an antenna and interference is induced in the conductor reaching the high logical state also if the bus is not in use and its state is expected to be low. AC wiring can induce the 50Hz wave in a [PJDL](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md) bus if close enough (see [video demonstration](https://www.youtube.com/watch?v=0EUNtM_dAFU)). A pull-down resistor is commonly used to discharge induced interference. 
 ```cpp
 I/O PIN ------------------- BUS
                       |
@@ -10,7 +8,7 @@ GND -------[/\/]------/
 
            resistor 500 KΩ - 10 MΩ
 ```
-The correct resistor value to be applied is very variable (500 KΩ - 10 MΩ), depending on the bus topology and the interference strength, but is often near to the mega ohm order. To find the correct resistor value run the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and start testing the resistors in descending order until the number of `BUSY` results is around 0. If interference and or CRC errors are still present, a strong palliative is the use of ferrite beads. Many devices where digital communication is used are equipped with it (see Sony Playstation wired controller). This is often provoked by AC appliances, powerful electric motors or other devices. 
+The correct resistor value to be applied is very variable (500 KΩ - 10 MΩ) depending on the bus topology and interference magnitude, but it is often near to the mega ohm order. To find the correct resistor value run the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and start testing the resistors in descending order until the number of **busy** is around 0. If interference and or CRC errors are still present, a strong palliative is the use of ferrite beads. Many devices where digital communication is used are equipped with it (see Sony Playstation wired controller). 
 ```cpp
               _______
              |       |
@@ -19,7 +17,7 @@ I/O PIN -----|-------|----- BUS
 
             ferrite bead
 ```   
-Bandwidth loss related to the system's power consumption is the sign of power supply interference. Never feed devices with shared power supply with highly demanding appliances like servos, motors or actuators. If this is not possible at least position a diode connected to `VIN`, able to block inverse current from the `VIN` pin back to the wire and use a capacitor to fill temporary feeding shortages.
+Bandwidth loss related to the system's power consumption is the sign of power supply interference. Try to avoid when possible to feed devices with a power supply shared with highly demanding appliances like servos, motors or actuators. If it is required, at least place a diode connected to `VIN`, able to block inverse current from the `VIN` pin back to the wire and use a capacitor to fill temporary feeding shortages.
 ```cpp
 GND ------
          |    
@@ -29,7 +27,7 @@ VIN ---------[|__]------- POWER SUPPLY FEED
 
              diode
 ```
-The above solution can reduce but not eliminate transient voltage spikes. A more decisive way to deal with transient voltage is to use diodes in opposition. This technique reduces the short duration electrical spikes can occur because of power shortages, power transitions in other large equipment on the same power line or lightning strikes.
+The solution described above can reduce but not eliminate transient voltage spikes. A more decisive way to deal with transient voltage is to use diodes in opposition. This technique reduces the short duration electrical spikes that can occur because of power shortages or power transitions in other large equipment on the same power line.
 ```cpp
              diode                       diode
 
@@ -40,7 +38,7 @@ GND ---------[__|]--------------|--------[__|]--- POWER SUPPLY FEED
                 |     resistor
 I/O PIN  -------|-------------------------------- BUS                         
 ```
-A serious step toward reliability is to use a well insulated wire (mil standard for radio communication / avionics surplus), but this can only be applied for home-made / non-serial production; a more standard approach is the use of a simple coaxial cable in one of its forms, from earbuds wire to super-expensive gold-plated coaxial. Thanks to the "sock" ground shielding the use of this sort of cable highly reduces interference and is also really handy, connecting also the ground with only one wire.
+A serious step towards reliability is to use a well insulated wire, for example a coaxial cable in one of its forms, from earbuds wire to super-expensive gold-plated radio equipment. Thanks to the "sock" ground shielding the use of this sort of cable highly reduces interference and is also really handy, connecting also the ground with only one wire.
 
 ```cpp
  _______                                   _______
