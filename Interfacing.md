@@ -24,7 +24,7 @@ PJON operates using many data-links and a lot of work has been done to make it c
 | Teensy 3.1    | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Raspberry Pi  | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 | Windows X86   | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
-| Linux         | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
+| Linux         | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ❌ |
 
 ✔️ compatible - ❌ not compatible
 
