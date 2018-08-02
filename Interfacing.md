@@ -26,7 +26,7 @@ PJON operates using many data-links and a lot of work has been done to make it c
 | Raspberry Pi  | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 | Windows X86   | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 | Linux         | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
-| Mac           | ❌ | ❌ | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ |
+| Mac           | ❌ | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ | ❌ |
 
 ✔️ compatible - ❌ not compatible
 
