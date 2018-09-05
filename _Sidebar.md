@@ -1,4 +1,5 @@
 + [Home](https://github.com/gioblu/PJON/wiki)
+---
 + [Documentation](https://github.com/gioblu/PJON/wiki/Documentation)
   * [Addressing](https://github.com/gioblu/PJON/blob/master/documentation/addressing.md)
   * [Configuration](https://github.com/gioblu/PJON/blob/master/documentation/configuration.md)
@@ -7,6 +8,7 @@
   * [Error handling](https://github.com/gioblu/PJON/tree/master/documentation/error-handling.md)
   * [IO pins setup](https://github.com/gioblu/PJON/tree/master/documentation/io-setup.md)
   * [Routing](https://github.com/gioblu/PJON/tree/master/documentation/routing.md)
+---
 + [Interfacing](https://github.com/gioblu/PJON/wiki/Interfacing)
   * [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
   * [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
@@ -14,6 +16,7 @@
   * [Raspberry Pi interfacing](https://github.com/gioblu/PJON/tree/master/examples/RPI/Local/ThroughSerial/BlinkTestReceiver)
   * [WINX86 interfacing](https://github.com/gioblu/PJON/tree/master/examples/WINX86/Local/ThroughSerial/BlinkTest/Transmitter)
   * [Troubleshooting](https://github.com/gioblu/PJON/wiki/Troubleshooting)
+---
 + [Strategies](https://github.com/gioblu/PJON/tree/master/src/strategies)
   * [Any](https://github.com/gioblu/PJON/tree/master/src/strategies/Any)
   * [AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)
@@ -30,6 +33,7 @@
   * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
     * [HC-12 LocalChat](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/ThroughSerial/HC-12-LocalChat)
   * [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
+---
 + [Compliant tools](https://github.com/gioblu/PJON/wiki/Compliant-tools)
   * [ModuleInterface](https://github.com/fredilarsen/ModuleInterface)
   * [PJON-python](https://github.com/Girgitt/PJON-python)
