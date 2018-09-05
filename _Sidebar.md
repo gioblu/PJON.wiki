@@ -1,6 +1,5 @@
 + [Home](https://github.com/gioblu/PJON/wiki)
----
-#### Documentation
+[Documentation](https://github.com/gioblu/PJON/tree/master/documentation)
 + [Addressing](https://github.com/gioblu/PJON/blob/master/documentation/addressing.md)
 + [Configuration](https://github.com/gioblu/PJON/blob/master/documentation/configuration.md)
 + [Data reception](https://github.com/gioblu/PJON/tree/master/documentation/data-reception.md)
