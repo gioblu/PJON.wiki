@@ -24,6 +24,7 @@
   * [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
     * [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
     * [Mitigate interference](https://github.com/gioblu/PJON/wiki/Mitigate-interference)
+    * [Cabling and connectors](https://github.com/gioblu/PJON/wiki/SoftwareBitBang-cabling-and-connectors)
     * [Troubleshooting](https://github.com/gioblu/PJON/wiki/SoftwareBitBang-troubleshooting)
     * [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis)
   * [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
