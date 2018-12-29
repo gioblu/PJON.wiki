@@ -8,7 +8,7 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 - [PJON v3.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-specification-v3.0.md)
 - [PJON Acknowledge v1.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-acknowledge-specification-v1.0.md)
 - [PJON Dynamic addressing v2.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-dynamic-addressing-specification-v2.0.md)
-- [PJDL v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md) - [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) - [PJDLS v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md)
+- [PJDL v3.0](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v3.0.md) - [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) - [PJDLS v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md)
 - [TSDL v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.0.md)
 
 #### Compliant tools
