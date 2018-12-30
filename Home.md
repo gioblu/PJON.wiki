@@ -43,7 +43,7 @@ With the GlobalUDP PJON strategy, multiple devices with Ethernet ports can use P
 **[OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)** | **Medium:** Radio, Wire |
 **Pins used:** 1 or 2
 
-Oversampling strategy comes from the [PJON_ASK](https://github.com/gioblu/PJON_ASK) repository, its procedure has been specified to obtain long range and high reliability using FSK/ASK/OOK 315/433MHz radio transceivers available on the market. It complies with [PJDLR v2.0](/src/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) specification. Take a look at the [video introduction](https://www.youtube.com/watch?v=G1ckfsMzPns) for a brief showcase of its features.
+Oversampling strategy comes from the [PJON_ASK](https://github.com/gioblu/PJON_ASK) repository, its procedure has been specified to obtain long range and high reliability using FSK/ASK/OOK 315/433MHz radio transceivers available on the market. It complies with [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) specification. Take a look at the [video introduction](https://www.youtube.com/watch?v=G1ckfsMzPns) for a brief showcase of its features.
 
 **[ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)** | **Medium:** Hardware Serial port |
 **Pins used:** 2
