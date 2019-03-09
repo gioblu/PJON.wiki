@@ -1,4 +1,6 @@
 + [Home](https://github.com/gioblu/PJON/wiki)
++ [How](https://www.pjon.org/how.php)
++ [Why](https://www.pjon.org/why.php)
 
 **[Documentation](https://github.com/gioblu/PJON/tree/master/documentation)**
 
