@@ -5,40 +5,21 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 [![Get PJON bus id](https://img.shields.io/badge/get-PJON%20bus%20id-lightgrey.svg)](http://www.pjon.org/get-bus-id.php)
 [![Get PJON device address](https://img.shields.io/badge/get-PJON%20device%20address-lightgrey.svg)](http://www.pjon.org/get-device-address.php)
 [![Join the chat at https://gitter.im/gioblu/PJON](https://badges.gitter.im/gioblu/PJON.svg)](https://gitter.im/gioblu/PJON?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) [![Donate](https://img.shields.io/badge/donate-Paypal-green.svg)](https://www.paypal.me/PJON)
-
-### Why PJON?
-PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 7 strategies available to communicate data with PJON on various media:
-
-**[SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)** | **Medium:** Wire | **Pins used:** 1 or 2
-
-SoftwareBitBang is based on micros and delayMicroseconds, needs 1 or optionally 2 wires and no additional hardware to handle one or many to many communication on a single channel or bus. It can be run on cheap and low performance microcontrollers. Bus maximum length is mostly limited by the resistance of the common conductive element used. It has been tested with up to 50m long insulated wires, results demonstrate the same high performance achieved with shorter lengths. It complies with [PJDL v3.0](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v3.0.md) data link layer specification. Take a look at the [video introduction](https://www.youtube.com/watch?v=Vg5aSlD-VCU) for a brief showcase of its features.
-
-**[AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)** | **Medium:** Light |
-**Pins used:** 1 (analog) or 2 (analog + digital)
-
-AnalogSampling complies with [PJDLS v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md), it is designed to communicate data wirelessly using light impulses and its sampling technique based on analog readings. It is optimized to use a single LED for both data transmission and reception, enabling bidirectional half-duplex communication with a single LED per device (ir, visible, uv) or with any sort of emitter and receiver pair.
-
-**[EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)** | **Medium:** Ethernet port, wired or WiFi
-
-With the EthernetTCP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a LAN, WAN or across the Internet.
-
-**[LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)** | **Medium:** Ethernet port, wired or WiFi
-
-With the LocalUDP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a local subnet, wired or over WiFi or both.
-
-**[GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)** | **Medium:** Ethernet port, wired or WiFi
-
-With the GlobalUDP PJON strategy, multiple devices with Ethernet ports can use PJON to communicate with each other on a LAN, WAN or across the internet.
-
-**[OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)** | **Medium:** Radio, Wire |
-**Pins used:** 1 or 2
-
-Oversampling strategy comes from the [PJON_ASK](https://github.com/gioblu/PJON_ASK) repository, its procedure has been specified to obtain long range and high reliability using FSK/ASK/OOK 315/433MHz radio transceivers available on the market. It complies with [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) specification. Take a look at the [video introduction](https://www.youtube.com/watch?v=G1ckfsMzPns) for a brief showcase of its features.
-
-**[ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)** | **Medium:** Hardware Serial port |
-**Pins used:** 2
-
-With ThroughSerial data link layer strategy, PJON can run through a software emulated or hardware Serial port. Thanks to this choice it is possible to leverage of virtually all the arduino compatible serial transceivers, like RS485, radio or infrared modules, still having PJON unchanged on top.
+| Strategy      | Physical layer | Protocol | Pins needed   |
+| ------------- | -------------- | -------- | ------------- |
+| [SoftwareBitBang](SoftwareBitBang) | Electrical impulses over conductive element | [PJDL](SoftwareBitBang/specification/PJDL-specification-v3.0.md) | 1 or 2 |
+| [AnalogSampling](AnalogSampling)  | Light pulses over air or optic fiber | [PJDLS](AnalogSampling/specification/PJDLS-specification-v2.0.md) | 1 or 2 |
+| [EthernetTCP](EthernetTCP)  | Electrical/radio impulses over wire/air | TCP | Ethernet port |
+| [LocalUDP](LocalUDP)  | Electrical/radio impulses over wire/air | UDP | Ethernet port |
+| [GlobalUDP](GlobalUDP)  | Electrical/radio impulses over wire/air | UDP | Ethernet port |
+| [DualUDP](DualUDP)  | Electrical/radio impulses over wire/air | UDP | Ethernet port |
+| [OverSampling](OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](OverSampling/specification/PJDLR-specification-v2.0.md) | 1 or 2 |
+| [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) | 1 or 2 |
+| [ThroughSerialAsync](ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) | 1 or 2 |
+| [ThroughLoRa](ThroughLoRa)  | Radio impulses over air | LoRa | 3 or 4 |
+| [ESPNOW](ESPNOW)  | Radio impulses over air | [ESPNOW](https://www.espressif.com/en/products/software/esp-now/overview) | WiFi link |
+| [LocalFile](LocalFile)  | Shared file system in memory | None | None |
+| [Any](Any)  | Virtual inheritance, any of the above | Any of the above | Any of the above |
 
 ### Practical test
 After selecting the medium to be used you can start to build your personal bus (that can be made by only two devices for testing):
