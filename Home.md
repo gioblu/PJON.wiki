@@ -6,18 +6,6 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 [![Get PJON device address](https://img.shields.io/badge/get-PJON%20device%20address-lightgrey.svg)](http://www.pjon.org/get-device-address.php)
 [![Join the chat at https://gitter.im/gioblu/PJON](https://badges.gitter.im/gioblu/PJON.svg)](https://gitter.im/gioblu/PJON?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) [![Donate](https://img.shields.io/badge/donate-Paypal-green.svg)](https://www.paypal.me/PJON)
 
-#### PJON (Padded Jittering Operative Network) Protocol specification
-- [PJON v3.1](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-specification-v3.1.md)
-- [PJON Acknowledge v1.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-protocol-acknowledge-specification-v1.0.md)
-- [PJON Dynamic addressing v3.0](https://github.com/gioblu/PJON/blob/master/specification/PJON-dynamic-addressing-specification-v3.0.md)
-- [PJDL v3.0](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v3.0.md) - [PJDLR v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v2.0.md) - [PJDLS v2.0](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md)
-- [TSDL v2.1](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md)
-
-#### Compliant tools
-- [ModuleInterface](https://github.com/fredilarsen/ModuleInterface) by Fred Larsen
-- [PJON-python](https://github.com/Girgitt/PJON-python) by Zbigniew Zasieczny
-- [PJON-piper](https://github.com/Girgitt/PJON-piper) by Zbigniew Zasieczny
-
 ### Why PJON?
 PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 7 strategies available to communicate data with PJON on various media:
 
