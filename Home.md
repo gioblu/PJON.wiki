@@ -9,21 +9,21 @@ PJON (Padded Jittering Operative Network) is an Arduino compatible, multi-master
 ### Why PJON?
 PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 7 strategies available to communicate data with PJON on various media:
 
-| Strategy      | Physical layer | Protocol | Pins needed   |
-| ------------- | -------------- | -------- | ------------- |
-| [SoftwareBitBang](SoftwareBitBang) | Electrical impulses over conductive element | [PJDL](SoftwareBitBang/specification/PJDL-specification-v3.0.md) | 1 or 2 |
-| [AnalogSampling](AnalogSampling)  | Light pulses over air or optic fiber | [PJDLS](AnalogSampling/specification/PJDLS-specification-v2.0.md) | 1 or 2 |
-| [EthernetTCP](EthernetTCP)  | Electrical/radio impulses over wire/air | TCP | Ethernet port |
-| [LocalUDP](LocalUDP)  | Electrical/radio impulses over wire/air | UDP | Ethernet port |
-| [GlobalUDP](GlobalUDP)  | Electrical/radio impulses over wire/air | UDP | Ethernet port |
-| [DualUDP](DualUDP)  | Electrical/radio impulses over wire/air | UDP | Ethernet port |
-| [OverSampling](OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](OverSampling/specification/PJDLR-specification-v2.0.md) | 1 or 2 |
-| [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) | 1 or 2 |
-| [ThroughSerialAsync](ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) | 1 or 2 |
-| [ThroughLoRa](ThroughLoRa)  | Radio impulses over air | LoRa | 3 or 4 |
-| [ESPNOW](ESPNOW)  | Radio impulses over air | [ESPNOW](https://www.espressif.com/en/products/software/esp-now/overview) | WiFi link |
-| [LocalFile](LocalFile)  | Shared file system in memory | None | None |
-| [Any](Any)  | Virtual inheritance, any of the above | Any of the above | Any of the above |
+| Strategy      | Physical layer | Protocol |
+| ------------- | -------------- | -------- |
+| [SoftwareBitBang](SoftwareBitBang) | Electrical impulses over conductive element | [PJDL](SoftwareBitBang/specification/PJDL-specification-v3.0.md) |
+| [AnalogSampling](AnalogSampling)  | Light pulses over air or optic fiber | [PJDLS](AnalogSampling/specification/PJDLS-specification-v2.0.md) |
+| [EthernetTCP](EthernetTCP)  | Electrical/radio impulses over wire/air | TCP |
+| [LocalUDP](LocalUDP)  | Electrical/radio impulses over wire/air | UDP |
+| [GlobalUDP](GlobalUDP)  | Electrical/radio impulses over wire/air | UDP |
+| [DualUDP](DualUDP)  | Electrical/radio impulses over wire/air | UDP |
+| [OverSampling](OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](OverSampling/specification/PJDLR-specification-v2.0.md) |
+| [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) |
+| [ThroughSerialAsync](ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) |
+| [ThroughLoRa](ThroughLoRa)  | Radio impulses over air | LoRa |
+| [ESPNOW](ESPNOW)  | Radio impulses over air | [ESPNOW](https://www.espressif.com/en/products/software/esp-now/overview) |
+| [LocalFile](LocalFile)  | Shared file system in memory | None |
+| [Any](Any)  | Virtual inheritance, any of the above | Any of the above |
 
 ### Practical test
 After selecting the medium to be used you can start to build your personal bus (that can be made by only two devices for testing):
