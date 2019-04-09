@@ -26,4 +26,4 @@ PJDL SINGLE WIRE BUS ____________| |
                            TVS     |
             GND      _______|______| 
 ```
-A transient-voltage-suppression (TVS) diode can be used to protect IO pins from voltage spikes induced on the bus and can respond to over-voltages faster than other common over-voltage protection components such as varistors.
+A transient-voltage-suppression (TVS) diode can be used to protect input-output pins from voltage spikes induced on the bus and can respond to over-voltages faster than other common over-voltage protection components such as varistors.
