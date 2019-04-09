@@ -21,8 +21,6 @@ Pinout:
    CABLE FEMALE
       HEADER
 ```
-
-### Low power unshielded servo wire
 Female 24-20AWG "servo wire" can be used although its cable size and length must be carefully selected taking in consideration the overall application's power supply requirements and selected components' maximum rating.
 
 ### Coaxial cable
