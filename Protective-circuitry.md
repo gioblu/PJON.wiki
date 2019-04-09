@@ -1,7 +1,8 @@
 During the design of a single wire network using [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang) extreme care must be taken to avoid any risk. A lightning strike nearby, heavy equipment wired up to the same power supply or other external sources may induce sudden but destructive voltage spikes that could cause damage to the input-output pins, magic smoke or even fire.
 
 ### Avoid the ground loop
-Before cutting the wires read about the [ground loop](https://en.wikipedia.org/wiki/Ground_loop_(electricity)). Generally is necessary to carry a ground along with the bus line although it is extremely important to design the wiring in such a way that grounds, in any point of the bus, have no potential between them. Keep distance between the wiring and AC appliances, do not use the same electrical conduit used for AC wiring. 
+Before cutting the wires read about the [ground loop](https://en.wikipedia.org/wiki/Ground_loop_(electricity)). Generally is necessary to carry a ground along with the bus line although it is extremely important to design the wiring in such a way that grounds, in any point of the bus, have no potential between them. Ground loop and induced AC on the bus can be destructive, to avoid risks, keep as much distance as possible between the wiring and AC appliances, do not use the same electrical conduit used for AC wiring and apply also the protective circuitry described below.
+
 ### Current limiting resistor
 ```
                                ______
