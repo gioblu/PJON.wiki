@@ -3,7 +3,7 @@ A male servo connector (composed by 3 pins with 2.54mm pitch) is economical, eas
 
 Pinout:
 - PJDL input/output signal (white or yellow)
-- Unregulated power supply (red)
+- Power supply (red)
 - Ground (black)
 
 ```cpp
