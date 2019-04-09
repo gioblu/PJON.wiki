@@ -13,7 +13,7 @@ If you don't know about the [ground loop](https://en.wikipedia.org/wiki/Ground_l
 PJDL SINGLE WIRE BUS ____/\/\/\__| IO PIN
                         110-180 Ω
 ```
-Pins can be optionally protected against overload adding a current limiting resistor to each connected pin. The resistor value can be obtained solving the following equation R = (operating voltage / pin max current drain), for example to obtain the current limiting resistor value for an Arduino Uno simply substitute its characteristics: R = (5v / 0.030A) = 166.66Ω.
+Pins can be protected against overload adding a current limiting resistor to each connected pin. The resistor value can be obtained solving the following equation R = (operating voltage / pin max current drain), for example to obtain the current limiting resistor value for an Arduino Uno simply substitute its characteristics: R = (5v / 0.030A) = 166.66Ω.
 
 ### Transient voltage suppressor
 ```
