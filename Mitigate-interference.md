@@ -49,7 +49,7 @@ GND ---------[__|]--------------|--------[__|]--- POWER SUPPLY FEED
 I/O PIN  -------|-------------------------------- BUS                         
 ```
 ### Coaxial cable
-A serious step towards reliability is to use a well insulated wire, for example a coaxial cable in one of its forms, from earbuds wire to super-expensive gold-plated radio equipment. Thanks to the "sock" ground shielding the use of this sort of cable highly reduces interference and is also really handy, connecting also the ground with only one wire.
+A serious step towards reliability is to use a well insulated wire, for example a coaxial cable in one of its forms, from earbuds wire to expensive gold-plated radio equipment. Thanks to the "sock" ground shielding the use of this sort of cable highly reduces interference and is also really handy, connecting also the ground with only one wire.
 
 ```cpp
  _______                                   _______
