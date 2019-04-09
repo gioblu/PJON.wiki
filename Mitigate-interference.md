@@ -1,6 +1,6 @@
 ![PJON Interference wiki](http://www.gioblu.com/PJON/PJON-radio.jpg)
 
-Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times **busy**, this means that the bus is acting as an antenna and interference is induced in the conductor reaching the high logical state also if the bus is not in use and its state is expected to be low. AC wiring can induce the 50Hz wave in a [PJDL](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md) bus if close enough (see [video demonstration](https://www.youtube.com/watch?v=0EUNtM_dAFU)). 
+Interference presence can be detected using the [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) example and its results. If the bus is detected many times **busy**, this may mean that interference in induced on the bus. AC wiring can induce the 50Hz wave in a [PJDL](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v2.0.md) bus if close enough (see [video demonstration](https://www.youtube.com/watch?v=0EUNtM_dAFU)). 
 
 ### Pull-down resistor
 A pull-down resistor is commonly used to discharge induced interference. 
