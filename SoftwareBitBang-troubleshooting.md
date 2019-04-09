@@ -1,4 +1,4 @@
-Pull PJON's latest stable version from this repository and run the `NetworkAnalysis` and `SpeedTest` examples. These 2 tests are designed to benchmark communication channel performance and reliability:
+Pull PJON's latest stable version from this repository and run the `NetworkAnalysis` and `SpeedTest` examples. These 2 tests are designed to benchmark performance and reliability:
 * Absolute communication speed
 * Practical bandwidth or channel throughput
 * Number of packets sent in the test window
