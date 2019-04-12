@@ -21,7 +21,7 @@ Pinout:
    CABLE FEMALE
       HEADER
 ```
-Female 24-20AWG "servo wire" can be used although its cable size and length must be carefully selected taking in consideration the overall application's power supply requirements and selected components' maximum rating.
+Female 24-20AWG "servo wire" can be used although its cable size and length must be carefully selected taking into consideration the overall application's power supply requirements and selected components' maximum rating.
 
 ### Coaxial cable
 A serious step towards reliability is to use a well insulated wire, for example a coaxial cable in one of its forms, from earbuds wire to expensive gold-plated radio equipment. Thanks to the "sock" ground shielding the use of this sort of cable highly reduces interference and is also really handy, connecting also the ground with only one wire.
