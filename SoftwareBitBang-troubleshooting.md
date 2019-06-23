@@ -1,6 +1,6 @@
 The first thing to do when trying to troubleshoot a problem with SoftwareBitBang is to donwload PJON's latest stable version from [www.PJON.org](www.PJON.org) or [www.github.com/gioblu/PJON](www.github.com/gioblu/PJON) from and test the following examples:
-1. [examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) tests connectivity on transmitter's side
-2. [examples/ARDUINO/Local/SoftwareBitBang/SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) tests connectivity on receiver's side
+1. [examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) tests transmitter's side
+2. [examples/ARDUINO/Local/SoftwareBitBang/SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) tests receiver's side
 
 Very often the problem can be related to an outdated or modified version of the library, so this may solve your problem. [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) and [SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) are designed to benchmark connectivity performance and reliability using the following analysis:
 * `Packet overhead` or how many bytes are added by PJON to data
