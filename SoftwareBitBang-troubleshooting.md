@@ -5,7 +5,7 @@ If the problem is not solved go further testing the following examples:
 1. [examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) tests transmitter's side
 2. [examples/ARDUINO/Local/SoftwareBitBang/SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) tests receiver's side
 
-[NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) and [SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) are designed to benchmark connectivity performance and reliability using the following analysis:
+[NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) and [SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) are designed to benchmark connectivity performance and reliability using the following terms:
 * `Packet overhead` or how many bytes are added by PJON to data
 * `Bandwidth` or maximum amount of bytes transmitted in a second
 * `Data throughput` or how many data bytes are transmitted every second
