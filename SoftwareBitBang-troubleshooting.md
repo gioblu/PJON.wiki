@@ -14,9 +14,9 @@ Very often the problem can be related to an outdated or modified version of the 
 
 #### Interpret results
 
-- Many `Fail` and or `Mistakes` may mean devices are near their **maximum communication range**
+- Many `Fail` and or `Mistakes` may mean that the **maximum communication range** has been reached
 - Many `Mistakes` and or low `Bandwidth` may mean that interference is present, see [mitigate interference](https://github.com/gioblu/PJON/wiki/Mitigate-interference)
-- Many `Fail` and or `Mistakes` and or low speed may indicate Bad timing configuration, if you are porting a new device or architecture to [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang), [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling) or [OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling) consider that each MCU can need a different timing configuration because of clock or system discrepancies. Try tweaking `BIT_WIDTH`, `BIT_SPACER`, `READ_DELAY` and `ACCEPTANCE` in `Timing.h`
+- Many `Fail` and or `Mistakes` and or low speed may indicate a bad timing configuration, if you are porting a new MCU/architecture to [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang), [AnalogSampling](https://github.com/gioblu/PJON/tree/master/strategies/AnalogSampling) or [OverSampling](https://github.com/gioblu/PJON/tree/master/strategies/OverSampling) consider different timing configuration may be required because of system discrepancies. Try tweaking `BIT_WIDTH`, `BIT_SPACER`, `READ_DELAY` and `ACCEPTANCE` in `Timing.h`
 - Low performance also after painstaking timing tweaks may indicate that the new MCU/architecture may not be fast enough to run SoftwareBitBang at the mode you are working with, try using a faster clock or optimize digital I/O perfomance or choosing a slower mode.
 
 
