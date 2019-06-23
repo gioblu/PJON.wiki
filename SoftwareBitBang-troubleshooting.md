@@ -1,3 +1,4 @@
+### Initial assessment
 The first thing to do when trying to troubleshoot a problem with SoftwareBitBang is to donwload PJON's latest stable version from [www.PJON.org](www.PJON.org) or [www.github.com/gioblu/PJON](www.github.com/gioblu/PJON) from and test the following examples:
 1. [examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) tests transmitter's side
 2. [examples/ARDUINO/Local/SoftwareBitBang/SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) tests receiver's side
@@ -12,12 +13,11 @@ Very often the problem can be related to an outdated or modified version of the 
 * `Busy` or how many times the channel is found busy
 * `Accuracy` or ratio between correct packets and packets that contain mistakes 
 
-#### Interpret results
-
+The result can be interpreted as follows:
 - Many `Fail` and or `Mistakes` may mean that the maximum communication range between devices has been reached
 - Many `Busy` and or `Mistakes` and or low `Bandwidth` may mean that interference is present, see [mitigate interference](https://github.com/gioblu/PJON/wiki/Mitigate-interference)
 - Many `Fail` and or `Mistakes` and or low `Bandwidth` may indicate a bad timing configuration, if you are porting a new MCU/architecture to [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/strategies/SoftwareBitBang) consider different timing configuration may be required because of system discrepancies. Try tweaking `SWBB_BIT_WIDTH`, `SWBB_BIT_SPACER`, `SWBB_READ_DELAY` and `SWBB_ACCEPTANCE` in `Timing.h`
 - Low performance also after painstaking timing tweaks may indicate that the new MCU/architecture may not be fast enough to run SoftwareBitBang at the mode you are working with, try using a faster clock or optimize digital I/O perfomance or choosing a slower mode.
 
-
+### Extended analysis 
 [examples/ARDUINO/Local/SoftwareBitBang/PacketSeparationTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/PacketSeparationTest) can be used to verify that frame separation is 100% reliable. This test has a transmitter device that sends a continuous random byte stream. The receiver device attempts to receive packets from pin 12, if an incoming packet is detected a false positive occurred. The receiver device prints the result of the test via serial. If any false positive is detected while testing a supported device, the system may dispatch corrupted data so please report this occurrence opening an issue in our github repository.
