@@ -8,7 +8,7 @@ Very often the problem can be related to an outdated or modified version of the 
 * `Data throughput` or how many data bytes are transmitted every second
 * `Packets sent` or number of packets transmitted in the test window
 * `Mistakes` or how many errors detected with CRC
-* `Fail` or how many times no acknowledgement was received
+* `Fail` or number of transmission failures occurred in the test windows
 * `Busy` or how many times the channel is found busy
 * `Accuracy` or ratio between correct packets and packets that contain mistakes 
 
