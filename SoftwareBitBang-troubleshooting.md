@@ -1,5 +1,7 @@
 ### Initial assessment
-The first thing to do when trying to troubleshoot a problem with SoftwareBitBang is to donwload PJON's latest stable version from [www.PJON.org](www.PJON.org) or [www.github.com/gioblu/PJON](www.github.com/gioblu/PJON) (very often issues are caused by an outdated or edited version of the library) and test the following examples:
+Study in detail your project's program because 99.9% of the times the problem is in there, specially if you are running supported hardware and doing orthodox stuff. If the issue is not solved donwload PJON's latest stable version from [www.PJON.org](www.PJON.org) or [www.github.com/gioblu/PJON](www.github.com/gioblu/PJON) (very often issues are caused by an outdated or edited version of the library) and test your project's program.
+
+If the problem is not solved go further testing the following examples:
 1. [examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) tests transmitter's side
 2. [examples/ARDUINO/Local/SoftwareBitBang/SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) tests receiver's side
 
