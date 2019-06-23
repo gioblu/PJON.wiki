@@ -1,9 +1,9 @@
 ### Initial assessment
-The first thing to do when trying to troubleshoot a problem with SoftwareBitBang is to donwload PJON's latest stable version from [www.PJON.org](www.PJON.org) or [www.github.com/gioblu/PJON](www.github.com/gioblu/PJON) from and test the following examples:
+The first thing to do when trying to troubleshoot a problem with SoftwareBitBang is to donwload PJON's latest stable version from [www.PJON.org](www.PJON.org) or [www.github.com/gioblu/PJON](www.github.com/gioblu/PJON) (very often issues are caused by an outdated or edited version of the library) and test the following examples:
 1. [examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) tests transmitter's side
 2. [examples/ARDUINO/Local/SoftwareBitBang/SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) tests receiver's side
 
-Very often the problem can be related to an outdated or modified version of the library, so this may solve your problem. [NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) and [SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) are designed to benchmark connectivity performance and reliability using the following analysis:
+[NetworkAnalysis](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/NetworkAnalysis) and [SpeedTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/SpeedTest) are designed to benchmark connectivity performance and reliability using the following analysis:
 * `Packet overhead` or how many bytes are added by PJON to data
 * `Bandwidth` or maximum amount of bytes transmitted in a second
 * `Data throughput` or how many data bytes are transmitted every second
