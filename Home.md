@@ -14,9 +14,9 @@ PJON is a tool created to simplify communication between devices and network eng
 | [SoftwareBitBang](SoftwareBitBang) | Electrical impulses over conductive element | [PJDL](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v4.0.md) |
 | [AnalogSampling](AnalogSampling)  | Light pulses over air or optic fiber | [PJDLS](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md) |
 | [EthernetTCP](EthernetTCP)  | Electrical/radio impulses over wire/air | TCP |
-| [LocalUDP](LocalUDP)  | Electrical/radio impulses over wire/air | UDP |
-| [GlobalUDP](GlobalUDP)  | Electrical/radio impulses over wire/air | UDP |
-| [DualUDP](DualUDP)  | Electrical/radio impulses over wire/air | UDP |
+| [LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)  | Electrical/radio impulses over wire/air | UDP |
+| [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)  | Electrical/radio impulses over wire/air | UDP |
+| [DualUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/DualUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [OverSampling](OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v3.0.md) |
 | [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
 | [ThroughSerialAsync](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
