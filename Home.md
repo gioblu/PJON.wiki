@@ -18,7 +18,7 @@ PJON is a tool created to simplify communication between devices and network eng
 | [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [DualUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/DualUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v3.0.md) |
-| [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
+| [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
 | [ThroughSerialAsync](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
 | [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)  | Radio impulses over air | LoRa |
 | [ESPNOW](https://github.com/gioblu/PJON/tree/master/src/strategies/ESPNOW)  | Radio impulses over air | [ESPNOW](https://www.espressif.com/en/products/software/esp-now/overview) |
