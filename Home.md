@@ -13,7 +13,7 @@ PJON is a tool created to simplify communication between devices and network eng
 | ------------- | -------------- | -------- |
 | [SoftwareBitBang](SoftwareBitBang) | Electrical impulses over conductive element | [PJDL](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v4.0.md) |
 | [AnalogSampling](AnalogSampling)  | Light pulses over air or optic fiber | [PJDLS](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md) |
-| [EthernetTCP](EthernetTCP)  | Electrical/radio impulses over wire/air | TCP |
+| [EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)  | Electrical/radio impulses over wire/air | TCP |
 | [LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [DualUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/DualUDP)  | Electrical/radio impulses over wire/air | UDP |
