@@ -11,14 +11,14 @@ PJON is a tool created to simplify communication between devices and network eng
 
 | Strategy      | Physical layer | Protocol |
 | ------------- | -------------- | -------- |
-| [SoftwareBitBang](SoftwareBitBang) | Electrical impulses over conductive element | [PJDL](SoftwareBitBang/specification/PJDL-specification-v3.0.md) |
-| [AnalogSampling](AnalogSampling)  | Light pulses over air or optic fiber | [PJDLS](AnalogSampling/specification/PJDLS-specification-v2.0.md) |
+| [SoftwareBitBang](SoftwareBitBang) | Electrical impulses over conductive element | [PJDL](https://github.com/gioblu/PJON/blob/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v4.0.md) |
+| [AnalogSampling](AnalogSampling)  | Light pulses over air or optic fiber | [PJDLS](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md) |
 | [EthernetTCP](EthernetTCP)  | Electrical/radio impulses over wire/air | TCP |
 | [LocalUDP](LocalUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [GlobalUDP](GlobalUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [DualUDP](DualUDP)  | Electrical/radio impulses over wire/air | UDP |
-| [OverSampling](OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](OverSampling/specification/PJDLR-specification-v2.0.md) |
-| [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) |
+| [OverSampling](OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v3.0.md) |
+| [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
 | [ThroughSerialAsync](ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](ThroughSerial/specification/TSDL-specification-v2.1.md) |
 | [ThroughLoRa](ThroughLoRa)  | Radio impulses over air | LoRa |
 | [ESPNOW](ESPNOW)  | Radio impulses over air | [ESPNOW](https://www.espressif.com/en/products/software/esp-now/overview) |
