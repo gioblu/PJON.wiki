@@ -19,11 +19,11 @@ PJON is a tool created to simplify communication between devices and network eng
 | [DualUDP](DualUDP)  | Electrical/radio impulses over wire/air | UDP |
 | [OverSampling](OverSampling)  | Electrical/radio impulses over wire/air | [PJDLR](https://github.com/gioblu/PJON/blob/master/src/strategies/OverSampling/specification/PJDLR-specification-v3.0.md) |
 | [ThroughSerial](ThroughSerial)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
-| [ThroughSerialAsync](ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
-| [ThroughLoRa](ThroughLoRa)  | Radio impulses over air | LoRa |
-| [ESPNOW](ESPNOW)  | Radio impulses over air | [ESPNOW](https://www.espressif.com/en/products/software/esp-now/overview) |
-| [LocalFile](LocalFile)  | Shared file system in memory | None |
-| [Any](Any)  | Virtual inheritance, any of the above | Any of the above |
+| [ThroughSerialAsync](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerialAsync)  | Electrical/radio impulses over wire/air | [TSDL](https://github.com/gioblu/PJON/blob/master/src/strategies/ThroughSerial/specification/TSDL-specification-v2.1.md) |
+| [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)  | Radio impulses over air | LoRa |
+| [ESPNOW](https://github.com/gioblu/PJON/tree/master/src/strategies/ESPNOW)  | Radio impulses over air | [ESPNOW](https://www.espressif.com/en/products/software/esp-now/overview) |
+| [LocalFile](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalFile)  | Shared file system in memory | None |
+| [Any](https://github.com/gioblu/PJON/tree/master/src/strategies/Any)  | Virtual inheritance, any of the above | Any of the above |
 
 ### Practical test
 After selecting the medium to be used you can start to build your personal bus (that can be made by only two devices for testing):
