@@ -27,6 +27,7 @@
 + [AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)
 + [LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)
 + [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)
++ [DualUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/DualUDP)
 + [EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)
 + [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
 + [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
@@ -39,6 +40,7 @@
 + [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)
   * [HC-12 LocalChat](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/ThroughSerial/HC-12-LocalChat)
 + [ThroughLoRa](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughLoRa)
++ [LocalFile](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalFile)
 
 **[Compliant tools](https://github.com/gioblu/PJON/wiki/Compliant-tools)**
 
