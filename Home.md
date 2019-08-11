@@ -46,8 +46,8 @@ PJON is a tool created to simplify communication between devices and network eng
 
 ✔️ compatible - ❌ not compatible
 
-### Practical test
-After selecting the medium to be used you can start to build your personal bus (that can be made by only two devices for testing):
+### Blink test
+For a simple entry level test use a couple of Arduino boards, connect together their ground and pin 12. 
 ```cpp  
  Arduino UNO        Arduino UNO
   _________   wire   _________
@@ -58,48 +58,4 @@ After selecting the medium to be used you can start to build your personal bus (
  |_________|        |_|_|__||_|
                       
 ```
-A simple entry level test can be to setup a couple of Arduino Duemilanove / Uno boards connected together with one single wire on both pins 12 as described in the illustration above (also sharing commong ground). When the devices are wired it is possible to test their connectivity sending a packet from device 1 to device 2 and see if device 2 receives it blinking a LED:
-```cpp
-#include <PJON.h>
-PJON<SoftwareBitBang> bus(1); // <Strategy name> bus(selected device id)
-
-void setup() {
-  bus.strategy.set_pin(12);
-  bus.begin();
-  bus.send_repeatedly(2, "B", 1, 1000000); // Send B to device 2 every second
-}
-
-void loop() {
-  bus.update();
-};
-```
-As you can see the code above, device 1 is simply sending a "B" every second to the device id 2.
-```cpp
-#include <PJON.h>
-PJON<SoftwareBitBang> bus(2); // <Strategy name> bus(selected device id)
-
-void setup() {
-  pinModeFast(13, OUTPUT);
-  digitalWriteFast(13, LOW); // Initialize LED 13 to be off
-  bus.strategy.set_pin(12);
-  bus.begin();
-  bus.set_receiver(receiver_function);
-};
-
-void receiver_function(
-  uint8_t *payload, 
-  uint16_t length, 
-  const PJON_Packet_Info &packet_info
-) {
-  if(payload[0] == 'B') {
-    digitalWrite(13, HIGH);
-    delay(30);
-    digitalWrite(13, LOW);
-  }
-}
-
-void loop() {
-  bus.receive(1000);
-};
-```
-On the receiver side is declared a receiver function that is called when a packet for the device is received. In this case, the function checks if the received character is "B" and if so, blinks the LED connected to pin 13. You should see the receiver device blinking every second.
+Flash on both arduinos the programs present in the [BlinkTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/BlinkTest) example directory. You should see the receiver device blinking every second.
