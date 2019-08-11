@@ -58,4 +58,4 @@ For a simple test you can use a couple of Arduino boards, connect together their
  |_________|        |_|_|__||_|
                       
 ```
-Flash on both arduinos the programs present in the [BlinkTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/BlinkTest) examples directory. You should see the receiver device blinking every second.
+Flash on both arduinos the programs present in the [BlinkTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/BlinkTest) directory. You should see the receiver device blinking every second.
