@@ -25,6 +25,7 @@
 
 + [Any](https://github.com/gioblu/PJON/tree/master/src/strategies/Any)
 + [AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)
+  * [LED selection](https://github.com/gioblu/PJON/blob/master/src/strategies/AnalogSampling/documentation/LED-selection.md)
 + [LocalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/LocalUDP)
 + [GlobalUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/GlobalUDP)
 + [DualUDP](https://github.com/gioblu/PJON/tree/master/src/strategies/DualUDP)
