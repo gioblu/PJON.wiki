@@ -1,6 +1,6 @@
 ![PJON wiki](http://www.gioblu.com/PJON/PJON-mars.jpg)
 
-### Why PJON?
+### What is PJON?
 PJON is a tool created to simplify communication between devices and network engineering. Choose the medium you prefer, build your own network of devices and make it work with few lines of code. There are 13 strategies available to communicate data with PJON on various media:
 
 | Strategy      | Physical layer | Protocol |
