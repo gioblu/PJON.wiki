@@ -47,7 +47,7 @@ PJON is a tool created to simplify communication between devices and network eng
 ✔️ compatible - ❌ not compatible
 
 ### Blink test
-For a simple entry level test use a couple of Arduino boards, connect together their ground and pin 12. 
+For a simple test you can use a couple of Arduino boards, connect together their ground and pin 12. 
 ```cpp  
  Arduino UNO        Arduino UNO
   _________   wire   _________
