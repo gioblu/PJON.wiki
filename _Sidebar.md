@@ -1,6 +1,8 @@
 + [Home](https://github.com/gioblu/PJON/wiki)
 + [How](https://www.pjon.org/how.php)
 + [Why](https://www.pjon.org/why.php)
++ [PJON protocol handbook](https://www.pjon-technologies.com/collections/frontpage/products/pjon-protocol-hand-book)
++ [PJON 12.0 big box](https://www.pjon-technologies.com/collections/frontpage/products/pjon-protocol-12-0-big-box)
 
 **[Documentation](https://github.com/gioblu/PJON/tree/master/documentation)**
 
