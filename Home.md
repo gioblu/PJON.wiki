@@ -59,3 +59,6 @@ For a simple test you can use a couple of Arduino boards, connect together their
                       
 ```
 Flash on both arduinos the programs present in the [BlinkTest](https://github.com/gioblu/PJON/tree/master/examples/ARDUINO/Local/SoftwareBitBang/BlinkTest) directory. You should see the receiver device blinking every second.
+
+
+If you are interested to support the development of this project buy the [PJON protocol handbook](https://www.pjon-technologies.com/collections/frontpage/products/pjon-protocol-hand-book) or the [PJON 12.0 big box](https://www.pjon-technologies.com/collections/frontpage/products/pjon-protocol-12-0-big-box).
