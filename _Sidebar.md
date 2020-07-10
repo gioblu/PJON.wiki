@@ -37,6 +37,7 @@
 + [EthernetTCP](https://github.com/gioblu/PJON/tree/master/src/strategies/EthernetTCP)
 + [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)
 + [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang)
+  * [ATtiny interfacing](https://github.com/gioblu/PJON/wiki/ATtiny-interfacing)
   * [ESP8266 interfacing](https://github.com/gioblu/PJON/wiki/ESP8266-interfacing)
   * [Protective circuitry](https://github.com/gioblu/PJON/wiki/Protective-circuitry)
   * [Mitigate interference](https://github.com/gioblu/PJON/wiki/Mitigate-interference)
