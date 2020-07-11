@@ -12,9 +12,8 @@ Avoid using the packet handler, or the use `update` or `send` functions, use onl
 
 This sketch demonstrates continuous data transmission from an Arduino to an ATtiny84/84A/85, Arduino blinks if an acknowledgment from ATtiny is received.
 ```cpp
-#include <PJON.h>
-// <Strategy name> bus(selected device id)
-PJON<SoftwareBitBang> bus(1); 
+#include <PJONSoftwareBitBang.h>
+PJONSoftwareBitBang bus(1); 
 
 void setup() {
   pinMode(13, OUTPUT);
@@ -35,13 +34,11 @@ void loop() {
 ```
 This is the sketch for ATtiny85:
 ```cpp
-// Max 10 characters packet (including overhead)
-#define PJON_PACKET_MAX_LENGTH 10 
-// Avoid using packet buffer
-#define PJON_MAX_PACKETS        0
-#include <PJON.h>
-// <Strategy name> bus(selected device id)
-PJON<SoftwareBitBang> bus(2);
+#define PJON_PACKET_MAX_LENGTH 10 // Max packet length (including overhead)
+#define PJON_MAX_PACKETS        0 // Avoid using packet buffer
+#include <PJONSoftwareBitBang.h>
+
+PJONSoftwareBitBang bus(2); // PJON bus instance
  
 void setup() {
   bus.strategy.set_pin(2);
