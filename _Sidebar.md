@@ -9,7 +9,7 @@
 
 **[Documentation](https://github.com/gioblu/PJON/tree/master/documentation)**
 
-+ [Update 12.x to 13.0](https://github.com/gioblu/PJON/wiki/How-to-update-12.x-compatible-software-to-13.0)
++ [Update PJON 12.x to 13.0](https://github.com/gioblu/PJON/wiki/How-to-update-12.x-compatible-software-to-13.0)
 + [Addressing](https://github.com/gioblu/PJON/blob/master/documentation/addressing.md)
 + [Configuration](https://github.com/gioblu/PJON/blob/master/documentation/configuration.md)
 + [Data reception](https://github.com/gioblu/PJON/tree/master/documentation/data-reception.md)
