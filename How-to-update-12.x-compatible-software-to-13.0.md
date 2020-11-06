@@ -1,4 +1,4 @@
-Version 13.0 includes a lot of changes although few modifications are generally required in software that depends on 12.x. Consider that the asynchronous acknowledgement feature has been removed, if you were using it, use the acknowledgement instead.
+Version 13.0 includes a lot of changes although few modifications are generally required in software that depends on 12.x. Consider that the asynchronous acknowledgement feature has been removed, if you were using it, use the acknowledgement instead. If you need any help feel free to open an [issue](https://github.com/gioblu/PJON/issues/new/choose) or chat with us on [gitter](https://gitter.im/gioblu/PJON).
 
 ### Inclusion
 In 12.x the [inclusion was quite complex and less mature](https://github.com/gioblu/PJON/blob/12.1/documentation/configuration.md#data-link-configuration). Templates were used directly and a constant was required to force the right strategy inclusion:
