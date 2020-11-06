@@ -1,0 +1,35 @@
+Version 13.0 includes a lot of changes although few modifications are generally required in software that depends on 12.x. Consider that the asynchronous acknowledgement feature has been removed, if you were using it, use the acknowledgement instead.
+
+### Inclusion
+In 12.x the [inclusion was quite complex and less mature](https://github.com/gioblu/PJON/blob/12.1/documentation/configuration.md#data-link-configuration). Templates were used directly and a constant was required to force the right strategy inclusion:
+```cpp
+#define PJON_INCLUDE_SWBB
+#include<PJON.h>
+
+PJON<SoftwareBitBang> bus;
+```
+In 13.0 the inclusion has been fixed and the template complexity is hidden behind a [macro](https://github.com/gioblu/PJON/blob/13.0/src/PJONSoftwareBitBang.h):
+```cpp
+  #include <PJONSoftwareBitBang.h>
+  PJONSoftwareBitBang bus;
+```
+Updating to 13.0 reduces the memory footprint of the program including only the code related to the strategy used.
+
+### `ThroughSerial`
+[ThroughSerial](https://github.com/gioblu/PJON/tree/13.0/src/strategies/ThroughSerial) now uses the 12.x `ThroughSerialAsync` implementation, the 12.x `ThroughSerial` implementation has been removed because of its poor performance. The updated implementation is more reliable and has a default timing configuration able to operate with longer latency.
+
+### `PJON_Packet_Info`
+In 13.0 the contents of `PJON_Packet_Info` have been rearranged, for more information see the [data structures](https://github.com/gioblu/PJON/blob/13.0/documentation/data-structures.md) documentation section:
+```cpp
+// 12.x
+Serial.print(packet_info.receiver_bus_id[0]); 
+// Print the first byte of the recipient's bus id 
+Serial.print(packet_info.sender_id);
+// Print the device id of the sender
+
+// 13.0
+Serial.print(packet_info.rx.bus_id[0]); 
+// Print the first byte of the recipient's bus id 
+Serial.print(packet_info.tx.id);
+// Print the device id of the sender
+```
