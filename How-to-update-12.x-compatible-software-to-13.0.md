@@ -33,3 +33,12 @@ Serial.print(packet_info.rx.bus_id[0]);
 Serial.print(packet_info.tx.id);
 // Print the device id of the sender
 ```
+
+| 12.x              | 13.0        |
+| ----------------- | ----------- |
+| `sender_id`       | `tx.id`     |
+| `receiver_id`     | `rx.id`     |
+| `sender_bus_id`   | `tx.bus_id` |
+| `receiver_bus_id` | `rx.bus_id` |
+
+
