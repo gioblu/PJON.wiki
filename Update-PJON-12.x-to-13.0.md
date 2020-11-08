@@ -39,7 +39,7 @@ Serial.print(packet_info.tx.id);
 | `receiver_bus_id` | `rx.bus_id` |
 
 ### Send functions
-The shared version of `send_packet`, `send_packet_blocking`, `send` and `send_repeatedly` have been changed. In 13.0 it is possible to call those functions passing a `PJON_Packet_Info` instead of a list of parameters as in was done in 12.x.
+The shared version of `send_packet`, `send_packet_blocking`, `send` and `send_repeatedly` have been changed. In 13.0 it is possible to call those functions passing a `PJON_Packet_Info` instead of a list of parameters as it was done in 12.x.
 
 ### ThroughSerial
 [ThroughSerial](https://github.com/gioblu/PJON/tree/13.0/src/strategies/ThroughSerial) now uses the 12.x `ThroughSerialAsync` implementation, the 12.x `ThroughSerial` implementation has been removed because of its poor performance. The updated implementation is more reliable and has a default timing configuration able to operate with longer latency.
