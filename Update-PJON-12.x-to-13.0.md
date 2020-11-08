@@ -15,13 +15,7 @@ In 13.0 the inclusion has been fixed and the template complexity is hidden behin
 ```
 Updating to 13.0 reduces the memory footprint of the program including only the code related to the strategy used.
 
-### ThroughSerial
-[ThroughSerial](https://github.com/gioblu/PJON/tree/13.0/src/strategies/ThroughSerial) now uses the 12.x `ThroughSerialAsync` implementation, the 12.x `ThroughSerial` implementation has been removed because of its poor performance. The updated implementation is more reliable and has a default timing configuration able to operate with longer latency.
-
-### SoftwareBitBang
-[SoftwareBitBang](https://github.com/gioblu/PJON/tree/13.0/src/strategies/SoftwareBitBang) now implements [PJDL 5.0](https://github.com/gioblu/PJON/blob/13.0/src/strategies/SoftwareBitBang/specification/PJDL-specification-v5.0.md). Only mode 1 and 2 preserved backward-compatibility.    
-
-### `PJON_Packet_Info`
+### Data structures
 In 13.0 the contents of `PJON_Packet_Info` have been rearranged, for more information see the [data structures](https://github.com/gioblu/PJON/blob/13.0/documentation/data-structures.md) documentation section:
 ```cpp
 // 12.x
@@ -44,4 +38,8 @@ Serial.print(packet_info.tx.id);
 | `sender_bus_id`   | `tx.bus_id` |
 | `receiver_bus_id` | `rx.bus_id` |
 
+### ThroughSerial
+[ThroughSerial](https://github.com/gioblu/PJON/tree/13.0/src/strategies/ThroughSerial) now uses the 12.x `ThroughSerialAsync` implementation, the 12.x `ThroughSerial` implementation has been removed because of its poor performance. The updated implementation is more reliable and has a default timing configuration able to operate with longer latency.
 
+### SoftwareBitBang
+[SoftwareBitBang](https://github.com/gioblu/PJON/tree/13.0/src/strategies/SoftwareBitBang) now implements [PJDL 5.0](https://github.com/gioblu/PJON/blob/13.0/src/strategies/SoftwareBitBang/specification/PJDL-specification-v5.0.md). Only mode 1 and 2 preserved backward-compatibility.    
