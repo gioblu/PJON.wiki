@@ -15,7 +15,7 @@ In 13.0 the inclusion has been fixed and the template complexity is hidden behin
 ```
 Updating to 13.0 reduces the memory footprint of the program including only the code related to the strategy used.
 
-### `ThroughSerial`
+### ThroughSerial
 [ThroughSerial](https://github.com/gioblu/PJON/tree/13.0/src/strategies/ThroughSerial) now uses the 12.x `ThroughSerialAsync` implementation, the 12.x `ThroughSerial` implementation has been removed because of its poor performance. The updated implementation is more reliable and has a default timing configuration able to operate with longer latency.
 
 ### SoftwareBitBang
