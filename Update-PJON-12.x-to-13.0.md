@@ -16,7 +16,7 @@ In 13.0 the inclusion has been fixed and the template complexity is hidden behin
 Updating to 13.0 reduces the memory footprint of the program including only the code related to the strategy used.
 
 ### Data structures
-In 13.0 the contents of `PJON_Packet_Info` have been rearranged, for more information see the [data structures](https://github.com/gioblu/PJON/blob/13.0/documentation/data-structures.md) documentation section:
+In 13.0 the contents of `PJON_Packet_Info` have been rearranged, for more information see [data structures](https://github.com/gioblu/PJON/blob/13.0/documentation/data-structures.md):
 ```cpp
 // 12.x
 Serial.print(packet_info.receiver_bus_id[0]); 
