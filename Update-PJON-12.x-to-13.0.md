@@ -46,3 +46,6 @@ The shared version of `send_packet`, `send_packet_blocking`, `send` and `send_re
 
 ### SoftwareBitBang
 In 13.0 [SoftwareBitBang](https://github.com/gioblu/PJON/tree/13.0/src/strategies/SoftwareBitBang) implements [PJDL 5.0](https://github.com/gioblu/PJON/blob/13.0/src/strategies/SoftwareBitBang/specification/PJDL-specification-v5.0.md). Only mode 1 and 2 preserved backward-compatibility. `SoftwareBitBang` does not require anymore a timeout configuration as it was done in 12.x with the constant `SWBB_TIMEOUT`. PJDL now specifies to derive the timeout from the length of the frame and `SoftwareBitBang` does that automatically.
+
+### Bus id setter and getter
+In 12.x the bus id getter and setter was not present and `bus_id` was accessed directly. In 13.0 `get_bus_id` and `set_bus_id` have been added.
