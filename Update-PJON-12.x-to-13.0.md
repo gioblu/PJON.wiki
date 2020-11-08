@@ -41,11 +41,11 @@ Serial.print(packet_info.tx.id);
 ### Send functions
 The shared version of `send_packet`, `send_packet_blocking`, `send` and `send_repeatedly` have been changed. In 13.0 it is possible to call those functions passing a `PJON_Packet_Info` instead of a list of parameters as it was done in 12.x.
 
+### Bus id setter and getter
+In 12.x the bus id getter and setter was not present and `bus_id` was accessed directly. In 13.0 `get_bus_id` and `set_bus_id` have been added.
+
 ### ThroughSerial
 [ThroughSerial](https://github.com/gioblu/PJON/tree/13.0/src/strategies/ThroughSerial) now uses the 12.x `ThroughSerialAsync` implementation, the 12.x `ThroughSerial` implementation has been removed because of its poor performance. The updated implementation is more reliable and has a default timing configuration able to operate with longer latency.
 
 ### SoftwareBitBang
 In 13.0 [SoftwareBitBang](https://github.com/gioblu/PJON/tree/13.0/src/strategies/SoftwareBitBang) implements [PJDL 5.0](https://github.com/gioblu/PJON/blob/13.0/src/strategies/SoftwareBitBang/specification/PJDL-specification-v5.0.md). Only mode 1 and 2 preserved backward-compatibility. `SoftwareBitBang` does not require anymore a timeout configuration as it was done in 12.x with the constant `SWBB_TIMEOUT`. PJDL now specifies to derive the timeout from the length of the frame and `SoftwareBitBang` does that automatically.
-
-### Bus id setter and getter
-In 12.x the bus id getter and setter was not present and `bus_id` was accessed directly. In 13.0 `get_bus_id` and `set_bus_id` have been added.
