@@ -3,9 +3,9 @@
 + [Why](https://www.pjon.org/why.php)
 
 **[Products](https://www.pjon-technologies.com)**
-+ [PJON protocol handbook](https://www.pjon-technologies.com/collections/frontpage/products/pjon-protocol-hand-book)
-+ [PJON 12.0 big box](https://www.pjon-technologies.com/collections/frontpage/products/pjon-protocol-12-0-big-box)
-+ [PJON 12.0 source-code](https://www.pjon-technologies.com/collections/frontpage/products/pjon-12-0-source-in-cd)
++ [PJON protocol handbook](https://www.pjon-technologies.com/collections/frontpage/products/the-pjon-protocol-handbook-v13)
++ [PJON 13.0 big box](https://www.pjon-technologies.com/collections/frontpage/products/pjon-13-0-big-box)
++ [PJ102 temperature and humidity sensor](https://www.pjon-technologies.com/collections/pj100-hardware/products/pjon-sensor-102)
 
 **[Documentation](https://github.com/gioblu/PJON/tree/master/documentation)**
 
