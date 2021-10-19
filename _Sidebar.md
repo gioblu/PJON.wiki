@@ -2,11 +2,6 @@
 + [How](https://www.pjon.org/how.php)
 + [Why](https://www.pjon.org/why.php)
 
-**[Products](https://www.pjon-technologies.com)**
-+ [PJON protocol handbook](https://www.pjon-technologies.com/collections/frontpage/products/the-pjon-protocol-handbook-v13)
-+ [PJON 13.0 big box](https://www.pjon-technologies.com/collections/frontpage/products/pjon-13-0-big-box)
-+ [PJ102 temperature and humidity sensor](https://www.pjon-technologies.com/collections/pj100-hardware/products/pjon-sensor-102)
-
 **[Documentation](https://github.com/gioblu/PJON/tree/master/documentation)**
 
 + [Update PJON 12.x to 13.0](https://github.com/gioblu/PJON/wiki/Update-PJON-12.x-to-13.0)
