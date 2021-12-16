@@ -4,7 +4,7 @@ PJON is a tool created to simplify network engineering and communication between
 
 | Strategy      | Physical layer | Protocol |
 | ------------- | -------------- | -------- |
-| [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang) | Single Wire | [PJDL](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v4.1.md) |
+| [SoftwareBitBang](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang) | Single Wire | [PJDL](https://github.com/gioblu/PJON/tree/master/src/strategies/SoftwareBitBang/specification/PJDL-specification-v5.0.md) |
 | [OverSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling)  | Radio | [PJDLR](https://github.com/gioblu/PJON/tree/master/src/strategies/OverSampling/specification/PJDLR-specification-v3.0.md) |
 | [AnalogSampling](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling)  | Light | [PJDLS](https://github.com/gioblu/PJON/tree/master/src/strategies/AnalogSampling/specification/PJDLS-specification-v2.0.md) |
 | [ThroughSerial](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial)  | Serial port | [TSDL](https://github.com/gioblu/PJON/tree/master/src/strategies/ThroughSerial/specification/TSDL-specification-v3.0.md) |
